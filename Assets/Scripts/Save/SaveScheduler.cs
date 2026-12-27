@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Save
 {
     [DisallowMultipleComponent]
-    public sealed class SaveScheduler : MonoBehaviour
+    public class SaveScheduler : MonoBehaviour
     {
         [SerializeField] private float interval = 0.8f;
                 private float elapsed;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Missions
 {
     [DisallowMultipleComponent]
-    public sealed class MissionsMonitor : MonoBehaviour
+    public class MissionsMonitor : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 100f;
                 [SerializeField] private float value;

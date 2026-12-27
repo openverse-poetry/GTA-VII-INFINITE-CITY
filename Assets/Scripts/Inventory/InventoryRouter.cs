@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Inventory
 {
     [DisallowMultipleComponent]
-    public sealed class InventoryRouter : MonoBehaviour
+    public class InventoryRouter : MonoBehaviour
     {
         [SerializeField] private float interval = 0.8f;
                 private float elapsed;

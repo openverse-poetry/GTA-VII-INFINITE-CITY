@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.UI
 {
     [DisallowMultipleComponent]
-    public sealed class UITracker : MonoBehaviour
+    public class UITracker : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 150f;
                 [SerializeField] private float value;

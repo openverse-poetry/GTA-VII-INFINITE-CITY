@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Services
 {
     [DisallowMultipleComponent]
-    public sealed class ServicesValidator : MonoBehaviour
+    public class ServicesValidator : MonoBehaviour
     {
         [SerializeField] private float radius = 13f;
                 [SerializeField] private LayerMask layers = ~0;

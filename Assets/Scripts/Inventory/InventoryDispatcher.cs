@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Inventory
 {
     [DisallowMultipleComponent]
-    public sealed class InventoryDispatcher : MonoBehaviour
+    public class InventoryDispatcher : MonoBehaviour
     {
         [SerializeField] private float maximum = 100f;
                 [SerializeField] private float current;

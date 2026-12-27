@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Animation
 {
     [DisallowMultipleComponent]
-    public sealed class AnimationManager : MonoBehaviour
+    public class AnimationManager : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 3f;

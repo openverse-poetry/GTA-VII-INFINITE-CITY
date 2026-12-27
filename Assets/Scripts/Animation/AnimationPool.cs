@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Animation
 {
     [DisallowMultipleComponent]
-    public sealed class AnimationPool : MonoBehaviour
+    public class AnimationPool : MonoBehaviour
     {
         [SerializeField] private float interval = 0.6f;
                 private float elapsed;

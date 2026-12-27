@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Audio
 {
     [DisallowMultipleComponent]
-    public sealed class AudioCatalog : MonoBehaviour
+    public class AudioCatalog : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 250f;
                 [SerializeField] private float value;

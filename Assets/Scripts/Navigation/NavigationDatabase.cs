@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Navigation
 {
     [DisallowMultipleComponent]
-    public sealed class NavigationDatabase : MonoBehaviour
+    public class NavigationDatabase : MonoBehaviour
     {
         [SerializeField] private float interval = 0.30000000000000004f;
                 private float elapsed;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Multiplayer
 {
     [DisallowMultipleComponent]
-    public sealed class MultiplayerValidator : MonoBehaviour
+    public class MultiplayerValidator : MonoBehaviour
     {
         [SerializeField] private float maximum = 300f;
                 [SerializeField] private float current;

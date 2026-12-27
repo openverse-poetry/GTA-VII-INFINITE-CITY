@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Economy
 {
     [DisallowMultipleComponent]
-    public sealed class EconomyScheduler : MonoBehaviour
+    public class EconomyScheduler : MonoBehaviour
     {
         [SerializeField] private float maximum = 250f;
                 [SerializeField] private float current;

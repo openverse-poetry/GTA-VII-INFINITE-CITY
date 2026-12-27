@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.World
 {
     [DisallowMultipleComponent]
-    public sealed class WorldFactory : MonoBehaviour
+    public class WorldFactory : MonoBehaviour
     {
         [SerializeField] private float maximum = 200f;
                 [SerializeField] private float current;

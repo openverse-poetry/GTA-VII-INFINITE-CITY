@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.World
 {
     [DisallowMultipleComponent]
-    public sealed class WorldDirector : MonoBehaviour
+    public class WorldDirector : MonoBehaviour
     {
         [SerializeField] private float interval = 0.6f;
                 private float elapsed;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Vehicles
 {
     [DisallowMultipleComponent]
-    public sealed class VehiclesScheduler : MonoBehaviour
+    public class VehiclesScheduler : MonoBehaviour
     {
         [SerializeField] private float radius = 8f;
                 [SerializeField] private LayerMask layers = ~0;

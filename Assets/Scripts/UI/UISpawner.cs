@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.UI
 {
     [DisallowMultipleComponent]
-    public sealed class UISpawner : MonoBehaviour
+    public class UISpawner : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 5f;

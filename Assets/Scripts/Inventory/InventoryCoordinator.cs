@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Inventory
 {
     [DisallowMultipleComponent]
-    public sealed class InventoryCoordinator : MonoBehaviour
+    public class InventoryCoordinator : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 8f;

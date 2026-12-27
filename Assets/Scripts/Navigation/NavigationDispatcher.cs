@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Navigation
 {
     [DisallowMultipleComponent]
-    public sealed class NavigationDispatcher : MonoBehaviour
+    public class NavigationDispatcher : MonoBehaviour
     {
         [SerializeField] private float radius = 15f;
                 [SerializeField] private LayerMask layers = ~0;

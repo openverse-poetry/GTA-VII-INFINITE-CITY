@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Player
 {
     [DisallowMultipleComponent]
-    public sealed class PlayerSensor : MonoBehaviour
+    public class PlayerSensor : MonoBehaviour
     {
         [SerializeField] private float interval = 0.9f;
                 private float elapsed;

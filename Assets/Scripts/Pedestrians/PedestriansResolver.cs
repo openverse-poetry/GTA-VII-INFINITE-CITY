@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Pedestrians
 {
     [DisallowMultipleComponent]
-    public sealed class PedestriansResolver : MonoBehaviour
+    public class PedestriansResolver : MonoBehaviour
     {
         [SerializeField] private float radius = 8f;
                 [SerializeField] private LayerMask layers = ~0;

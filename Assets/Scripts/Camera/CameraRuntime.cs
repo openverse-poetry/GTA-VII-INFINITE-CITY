@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Camera
 {
     [DisallowMultipleComponent]
-    public sealed class CameraRuntime : MonoBehaviour
+    public class CameraRuntime : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 8f;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Navigation
 {
     [DisallowMultipleComponent]
-    public sealed class NavigationMonitor : MonoBehaviour
+    public class NavigationMonitor : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 100f;
                 [SerializeField] private float value;

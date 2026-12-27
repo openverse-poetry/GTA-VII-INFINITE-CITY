@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Economy
 {
     [DisallowMultipleComponent]
-    public sealed class EconomyConfiguration : MonoBehaviour
+    public class EconomyConfiguration : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 350f;
                 [SerializeField] private float value;

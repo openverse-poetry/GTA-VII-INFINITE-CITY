@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Inventory
 {
     [DisallowMultipleComponent]
-    public sealed class InventoryTracker : MonoBehaviour
+    public class InventoryTracker : MonoBehaviour
     {
         [SerializeField] private float radius = 10f;
                 [SerializeField] private LayerMask layers = ~0;

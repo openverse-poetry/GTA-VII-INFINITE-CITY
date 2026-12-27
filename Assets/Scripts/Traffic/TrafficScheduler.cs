@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Traffic
 {
     [DisallowMultipleComponent]
-    public sealed class TrafficScheduler : MonoBehaviour
+    public class TrafficScheduler : MonoBehaviour
     {
         [SerializeField] private float maximum = 350f;
                 [SerializeField] private float current;

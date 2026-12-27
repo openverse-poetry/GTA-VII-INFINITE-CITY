@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Services
 {
     [DisallowMultipleComponent]
-    public sealed class ServicesManager : MonoBehaviour
+    public class ServicesManager : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 3f;

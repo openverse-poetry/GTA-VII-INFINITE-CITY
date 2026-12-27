@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Police
 {
     [DisallowMultipleComponent]
-    public sealed class PoliceFactory : MonoBehaviour
+    public class PoliceFactory : MonoBehaviour
     {
         [SerializeField] private float radius = 15f;
                 [SerializeField] private LayerMask layers = ~0;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Vehicles
 {
     [DisallowMultipleComponent]
-    public sealed class VehiclesProfile : MonoBehaviour
+    public class VehiclesProfile : MonoBehaviour
     {
         [SerializeField] private float maximum = 300f;
                 [SerializeField] private float current;

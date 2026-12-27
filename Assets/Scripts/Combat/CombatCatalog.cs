@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Combat
 {
     [DisallowMultipleComponent]
-    public sealed class CombatCatalog : MonoBehaviour
+    public class CombatCatalog : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 5f;

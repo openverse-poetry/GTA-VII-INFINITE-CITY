@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Animation
 {
     [DisallowMultipleComponent]
-    public sealed class AnimationSpawner : MonoBehaviour
+    public class AnimationSpawner : MonoBehaviour
     {
         [SerializeField] private float maximum = 150f;
                 [SerializeField] private float current;

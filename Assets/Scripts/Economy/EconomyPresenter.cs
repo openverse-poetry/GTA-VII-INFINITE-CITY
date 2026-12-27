@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Economy
 {
     [DisallowMultipleComponent]
-    public sealed class EconomyPresenter : MonoBehaviour
+    public class EconomyPresenter : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 3f;

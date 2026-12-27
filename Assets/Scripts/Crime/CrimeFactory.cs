@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Crime
 {
     [DisallowMultipleComponent]
-    public sealed class CrimeFactory : MonoBehaviour
+    public class CrimeFactory : MonoBehaviour
     {
         [SerializeField] private float maximum = 200f;
                 [SerializeField] private float current;

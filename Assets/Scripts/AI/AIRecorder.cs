@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.AI
 {
     [DisallowMultipleComponent]
-    public sealed class AIRecorder : MonoBehaviour
+    public class AIRecorder : MonoBehaviour
     {
         [SerializeField] private float interval = 0.5f;
                 private float elapsed;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Save
 {
     [DisallowMultipleComponent]
-    public sealed class SaveCatalog : MonoBehaviour
+    public class SaveCatalog : MonoBehaviour
     {
         [SerializeField] private float maximum = 350f;
                 [SerializeField] private float current;

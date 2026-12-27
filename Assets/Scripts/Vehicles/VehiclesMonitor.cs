@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Vehicles
 {
     [DisallowMultipleComponent]
-    public sealed class VehiclesMonitor : MonoBehaviour
+    public class VehiclesMonitor : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 2f;

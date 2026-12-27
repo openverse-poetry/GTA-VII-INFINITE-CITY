@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Player
 {
     [DisallowMultipleComponent]
-    public sealed class PlayerStateMachine : MonoBehaviour
+    public class PlayerStateMachine : MonoBehaviour
     {
         [SerializeField] private float radius = 5f;
                 [SerializeField] private LayerMask layers = ~0;

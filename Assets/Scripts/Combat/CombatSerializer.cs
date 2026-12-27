@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Combat
 {
     [DisallowMultipleComponent]
-    public sealed class CombatSerializer : MonoBehaviour
+    public class CombatSerializer : MonoBehaviour
     {
         [SerializeField] private float maximum = 150f;
                 [SerializeField] private float current;

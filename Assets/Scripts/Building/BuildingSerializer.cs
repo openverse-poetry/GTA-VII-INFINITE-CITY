@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Building
 {
     [DisallowMultipleComponent]
-    public sealed class BuildingSerializer : MonoBehaviour
+    public class BuildingSerializer : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 7f;

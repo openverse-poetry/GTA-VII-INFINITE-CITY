@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Audio
 {
     [DisallowMultipleComponent]
-    public sealed class AudioStatistics : MonoBehaviour
+    public class AudioStatistics : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 5f;

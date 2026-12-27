@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.World
 {
     [DisallowMultipleComponent]
-    public sealed class WorldLifecycle : MonoBehaviour
+    public class WorldLifecycle : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 450f;
                 [SerializeField] private float value;

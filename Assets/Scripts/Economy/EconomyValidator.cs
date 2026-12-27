@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Economy
 {
     [DisallowMultipleComponent]
-    public sealed class EconomyValidator : MonoBehaviour
+    public class EconomyValidator : MonoBehaviour
     {
         [SerializeField] private float maximum = 200f;
                 [SerializeField] private float current;

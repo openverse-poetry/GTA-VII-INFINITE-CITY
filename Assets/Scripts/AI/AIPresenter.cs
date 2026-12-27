@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.AI
 {
     [DisallowMultipleComponent]
-    public sealed class AIPresenter : MonoBehaviour
+    public class AIPresenter : MonoBehaviour
     {
         [SerializeField] private float maximum = 250f;
                 [SerializeField] private float current;

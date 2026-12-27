@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Services
 {
     [DisallowMultipleComponent]
-    public sealed class ServicesSerializer : MonoBehaviour
+    public class ServicesSerializer : MonoBehaviour
     {
         [SerializeField] private float maximum = 250f;
                 [SerializeField] private float current;

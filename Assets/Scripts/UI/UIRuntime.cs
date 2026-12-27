@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.UI
 {
     [DisallowMultipleComponent]
-    public sealed class UIRuntime : MonoBehaviour
+    public class UIRuntime : MonoBehaviour
     {
         [SerializeField] private float maximum = 100f;
                 [SerializeField] private float current;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Traffic
 {
     [DisallowMultipleComponent]
-    public sealed class TrafficRecorder : MonoBehaviour
+    public class TrafficRecorder : MonoBehaviour
     {
         [SerializeField] private float radius = 11f;
                 [SerializeField] private LayerMask layers = ~0;

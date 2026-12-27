@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.World
 {
     [DisallowMultipleComponent]
-    public sealed class WorldSpawner : MonoBehaviour
+    public class WorldSpawner : MonoBehaviour
     {
         [SerializeField] private float radius = 8f;
                 [SerializeField] private LayerMask layers = ~0;

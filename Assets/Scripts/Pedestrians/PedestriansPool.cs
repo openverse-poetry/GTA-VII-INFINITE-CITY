@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Pedestrians
 {
     [DisallowMultipleComponent]
-    public sealed class PedestriansPool : MonoBehaviour
+    public class PedestriansPool : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 6f;

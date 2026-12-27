@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Police
 {
     [DisallowMultipleComponent]
-    public sealed class PoliceController : MonoBehaviour
+    public class PoliceController : MonoBehaviour
     {
         [SerializeField] private float maximum = 200f;
                 [SerializeField] private float current;

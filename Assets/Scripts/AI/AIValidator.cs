@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.AI
 {
     [DisallowMultipleComponent]
-    public sealed class AIValidator : MonoBehaviour
+    public class AIValidator : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 300f;
                 [SerializeField] private float value;

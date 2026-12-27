@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Traffic
 {
     [DisallowMultipleComponent]
-    public sealed class TrafficController : MonoBehaviour
+    public class TrafficController : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 2f;

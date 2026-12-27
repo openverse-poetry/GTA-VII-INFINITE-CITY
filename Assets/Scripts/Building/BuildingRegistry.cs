@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Building
 {
     [DisallowMultipleComponent]
-    public sealed class BuildingRegistry : MonoBehaviour
+    public class BuildingRegistry : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 200f;
                 [SerializeField] private float value;

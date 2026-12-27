@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Environment
 {
     [DisallowMultipleComponent]
-    public sealed class EnvironmentAdapter : MonoBehaviour
+    public class EnvironmentAdapter : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 2f;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Police
 {
     [DisallowMultipleComponent]
-    public sealed class PoliceValidator : MonoBehaviour
+    public class PoliceValidator : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 300f;
                 [SerializeField] private float value;

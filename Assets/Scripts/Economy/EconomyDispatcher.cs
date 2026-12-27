@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Economy
 {
     [DisallowMultipleComponent]
-    public sealed class EconomyDispatcher : MonoBehaviour
+    public class EconomyDispatcher : MonoBehaviour
     {
         [SerializeField] private float interval = 0.9f;
                 private float elapsed;

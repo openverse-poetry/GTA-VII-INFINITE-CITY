@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Crime
 {
     [DisallowMultipleComponent]
-    public sealed class CrimeTracker : MonoBehaviour
+    public class CrimeTracker : MonoBehaviour
     {
         [SerializeField] private Transform target;
                 [SerializeField, Min(0f)] private float speed = 3f;

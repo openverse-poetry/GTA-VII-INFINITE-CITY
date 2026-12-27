@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Crime
 {
     [DisallowMultipleComponent]
-    public sealed class CrimeDebugView : MonoBehaviour
+    public class CrimeDebugView : MonoBehaviour
     {
         [SerializeField] private float radius = 9f;
                 [SerializeField] private LayerMask layers = ~0;

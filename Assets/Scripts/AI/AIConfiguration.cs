@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.AI
 {
     [DisallowMultipleComponent]
-    public sealed class AIConfiguration : MonoBehaviour
+    public class AIConfiguration : MonoBehaviour
     {
         [SerializeField] private float radius = 6f;
                 [SerializeField] private LayerMask layers = ~0;

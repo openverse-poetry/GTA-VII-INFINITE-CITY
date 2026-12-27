@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Missions
 {
     [DisallowMultipleComponent]
-    public sealed class MissionsDispatcher : MonoBehaviour
+    public class MissionsDispatcher : MonoBehaviour
     {
         [SerializeField] private float radius = 15f;
                 [SerializeField] private LayerMask layers = ~0;

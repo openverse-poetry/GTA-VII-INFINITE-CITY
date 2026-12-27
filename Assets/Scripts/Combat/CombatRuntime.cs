@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Combat
 {
     [DisallowMultipleComponent]
-    public sealed class CombatRuntime : MonoBehaviour
+    public class CombatRuntime : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 400f;
                 [SerializeField] private float value;

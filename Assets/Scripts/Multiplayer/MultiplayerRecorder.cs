@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Multiplayer
 {
     [DisallowMultipleComponent]
-    public sealed class MultiplayerRecorder : MonoBehaviour
+    public class MultiplayerRecorder : MonoBehaviour
     {
         [SerializeField] private float radius = 11f;
                 [SerializeField] private LayerMask layers = ~0;

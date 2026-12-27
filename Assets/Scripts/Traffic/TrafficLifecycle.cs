@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Traffic
 {
     [DisallowMultipleComponent]
-    public sealed class TrafficLifecycle : MonoBehaviour
+    public class TrafficLifecycle : MonoBehaviour
     {
         [SerializeField] private float radius = 16f;
                 [SerializeField] private LayerMask layers = ~0;

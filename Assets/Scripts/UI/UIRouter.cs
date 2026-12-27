@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.UI
 {
     [DisallowMultipleComponent]
-    public sealed class UIRouter : MonoBehaviour
+    public class UIRouter : MonoBehaviour
     {
         [SerializeField] private float radius = 12f;
                 [SerializeField] private LayerMask layers = ~0;

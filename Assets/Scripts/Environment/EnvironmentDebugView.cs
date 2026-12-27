@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Environment
 {
     [DisallowMultipleComponent]
-    public sealed class EnvironmentDebugView : MonoBehaviour
+    public class EnvironmentDebugView : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 300f;
                 [SerializeField] private float value;

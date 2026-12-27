@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Camera
 {
     [DisallowMultipleComponent]
-    public sealed class CameraConfiguration : MonoBehaviour
+    public class CameraConfiguration : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 350f;
                 [SerializeField] private float value;

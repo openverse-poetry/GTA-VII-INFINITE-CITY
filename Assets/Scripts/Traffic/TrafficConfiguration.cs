@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Traffic
 {
     [DisallowMultipleComponent]
-    public sealed class TrafficConfiguration : MonoBehaviour
+    public class TrafficConfiguration : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 350f;
                 [SerializeField] private float value;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Building
 {
     [DisallowMultipleComponent]
-    public sealed class BuildingPool : MonoBehaviour
+    public class BuildingPool : MonoBehaviour
     {
         [SerializeField] private float radius = 13f;
                 [SerializeField] private LayerMask layers = ~0;

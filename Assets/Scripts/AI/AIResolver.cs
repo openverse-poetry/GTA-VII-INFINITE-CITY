@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.AI
 {
     [DisallowMultipleComponent]
-    public sealed class AIResolver : MonoBehaviour
+    public class AIResolver : MonoBehaviour
     {
         [SerializeField] private float maximum = 350f;
                 [SerializeField] private float current;

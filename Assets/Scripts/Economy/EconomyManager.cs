@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Economy
 {
     [DisallowMultipleComponent]
-    public sealed class EconomyManager : MonoBehaviour
+    public class EconomyManager : MonoBehaviour
     {
         [SerializeField] private float radius = 14f;
                 [SerializeField] private LayerMask layers = ~0;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.World
 {
     [DisallowMultipleComponent]
-    public sealed class WorldDebugView : MonoBehaviour
+    public class WorldDebugView : MonoBehaviour
     {
         [SerializeField] private float radius = 9f;
                 [SerializeField] private LayerMask layers = ~0;

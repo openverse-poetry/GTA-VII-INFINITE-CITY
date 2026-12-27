@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Services
 {
     [DisallowMultipleComponent]
-    public sealed class ServicesSettings : MonoBehaviour
+    public class ServicesSettings : MonoBehaviour
     {
         [SerializeField] private float interval = 0.9f;
                 private float elapsed;

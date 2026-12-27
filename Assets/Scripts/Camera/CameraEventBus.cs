@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Camera
 {
     [DisallowMultipleComponent]
-    public sealed class CameraEventBus : MonoBehaviour
+    public class CameraEventBus : MonoBehaviour
     {
         [SerializeField] private float radius = 14f;
                 [SerializeField] private LayerMask layers = ~0;

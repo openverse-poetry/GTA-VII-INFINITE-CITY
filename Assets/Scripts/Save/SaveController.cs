@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Save
 {
     [DisallowMultipleComponent]
-    public sealed class SaveController : MonoBehaviour
+    public class SaveController : MonoBehaviour
     {
         [SerializeField] private float radius = 5f;
                 [SerializeField] private LayerMask layers = ~0;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Multiplayer
 {
     [DisallowMultipleComponent]
-    public sealed class MultiplayerFactory : MonoBehaviour
+    public class MultiplayerFactory : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 400f;
                 [SerializeField] private float value;

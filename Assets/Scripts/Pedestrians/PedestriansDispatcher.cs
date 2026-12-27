@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Pedestrians
 {
     [DisallowMultipleComponent]
-    public sealed class PedestriansDispatcher : MonoBehaviour
+    public class PedestriansDispatcher : MonoBehaviour
     {
         [SerializeField, Min(0f)] private float capacity = 200f;
                 [SerializeField] private float value;

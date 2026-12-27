@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Player
 {
     [DisallowMultipleComponent]
-    public sealed class PlayerTracker : MonoBehaviour
+    public class PlayerTracker : MonoBehaviour
     {
         [SerializeField] private float interval = 0.4f;
                 private float elapsed;

@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Vehicles
 {
     [DisallowMultipleComponent]
-    public sealed class VehiclesTracker : MonoBehaviour
+    public class VehiclesTracker : MonoBehaviour
     {
         [SerializeField] private float radius = 6f;
                 [SerializeField] private LayerMask layers = ~0;

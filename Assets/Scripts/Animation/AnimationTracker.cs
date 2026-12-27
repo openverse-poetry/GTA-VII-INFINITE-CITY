@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Animation
 {
     [DisallowMultipleComponent]
-    public sealed class AnimationTracker : MonoBehaviour
+    public class AnimationTracker : MonoBehaviour
     {
         [SerializeField] private float radius = 14f;
                 [SerializeField] private LayerMask layers = ~0;

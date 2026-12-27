@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Traffic
 {
     [DisallowMultipleComponent]
-    public sealed class TrafficDebugView : MonoBehaviour
+    public class TrafficDebugView : MonoBehaviour
     {
         [SerializeField] private float interval = 0.30000000000000004f;
                 private float elapsed;

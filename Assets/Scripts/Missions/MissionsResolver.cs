@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Missions
 {
     [DisallowMultipleComponent]
-    public sealed class MissionsResolver : MonoBehaviour
+    public class MissionsResolver : MonoBehaviour
     {
         [SerializeField] private float interval = 0.5f;
                 private float elapsed;

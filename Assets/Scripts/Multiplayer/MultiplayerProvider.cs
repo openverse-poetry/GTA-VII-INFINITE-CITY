@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Multiplayer
 {
     [DisallowMultipleComponent]
-    public sealed class MultiplayerProvider : MonoBehaviour
+    public class MultiplayerProvider : MonoBehaviour
     {
         [SerializeField] private float interval = 0.1f;
                 private float elapsed;

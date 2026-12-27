@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Police
 {
     [DisallowMultipleComponent]
-    public sealed class PoliceCoordinator : MonoBehaviour
+    public class PoliceCoordinator : MonoBehaviour
     {
         [SerializeField] private float interval = 0.9f;
                 private float elapsed;

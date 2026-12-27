@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Combat
 {
     [DisallowMultipleComponent]
-    public sealed class CombatRegistry : MonoBehaviour
+    public class CombatRegistry : MonoBehaviour
     {
         [SerializeField] private float radius = 7f;
                 [SerializeField] private LayerMask layers = ~0;

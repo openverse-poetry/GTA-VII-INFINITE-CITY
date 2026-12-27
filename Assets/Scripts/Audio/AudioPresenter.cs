@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Audio
 {
     [DisallowMultipleComponent]
-    public sealed class AudioPresenter : MonoBehaviour
+    public class AudioPresenter : MonoBehaviour
     {
         [SerializeField] private float interval = 0.4f;
                 private float elapsed;

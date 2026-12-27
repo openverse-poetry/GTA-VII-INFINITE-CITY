@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.AI
 {
     [DisallowMultipleComponent]
-    public sealed class AIEventBus : MonoBehaviour
+    public class AIEventBus : MonoBehaviour
     {
         [SerializeField] private float interval = 0.9f;
                 private float elapsed;

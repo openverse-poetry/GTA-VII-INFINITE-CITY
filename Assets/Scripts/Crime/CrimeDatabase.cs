@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Crime
 {
     [DisallowMultipleComponent]
-    public sealed class CrimeDatabase : MonoBehaviour
+    public class CrimeDatabase : MonoBehaviour
     {
         [SerializeField] private float interval = 0.5f;
                 private float elapsed;

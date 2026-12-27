@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Combat
 {
     [DisallowMultipleComponent]
-    public sealed class CombatAdapter : MonoBehaviour
+    public class CombatAdapter : MonoBehaviour
     {
         [SerializeField] private float interval = 0.1f;
                 private float elapsed;

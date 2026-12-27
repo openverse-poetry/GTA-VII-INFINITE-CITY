@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Combat
 {
     [DisallowMultipleComponent]
-    public sealed class CombatRouter : MonoBehaviour
+    public class CombatRouter : MonoBehaviour
     {
         [SerializeField] private float interval = 0.5f;
                 private float elapsed;

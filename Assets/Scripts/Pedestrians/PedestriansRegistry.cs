@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Pedestrians
 {
     [DisallowMultipleComponent]
-    public sealed class PedestriansRegistry : MonoBehaviour
+    public class PedestriansRegistry : MonoBehaviour
     {
         [SerializeField] private float interval = 0.9f;
                 private float elapsed;

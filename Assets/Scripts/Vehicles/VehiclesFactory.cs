@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Vehicles
 {
     [DisallowMultipleComponent]
-    public sealed class VehiclesFactory : MonoBehaviour
+    public class VehiclesFactory : MonoBehaviour
     {
         [SerializeField] private float interval = 0.2f;
                 private float elapsed;

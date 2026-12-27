@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.AI
 {
     [DisallowMultipleComponent]
-    public sealed class AICatalog : MonoBehaviour
+    public class AICatalog : MonoBehaviour
     {
         [SerializeField] private float interval = 0.8f;
                 private float elapsed;

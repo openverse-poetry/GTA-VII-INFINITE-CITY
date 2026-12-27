@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Camera
 {
     [DisallowMultipleComponent]
-    public sealed class CameraProfile : MonoBehaviour
+    public class CameraProfile : MonoBehaviour
     {
         [SerializeField] private float interval = 0.6f;
                 private float elapsed;

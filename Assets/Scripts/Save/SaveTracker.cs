@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Save
 {
     [DisallowMultipleComponent]
-    public sealed class SaveTracker : MonoBehaviour
+    public class SaveTracker : MonoBehaviour
     {
         [SerializeField] private float interval = 0.9f;
                 private float elapsed;

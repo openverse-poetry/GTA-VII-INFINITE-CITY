@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Animation
 {
     [DisallowMultipleComponent]
-    public sealed class AnimationValidator : MonoBehaviour
+    public class AnimationValidator : MonoBehaviour
     {
         [SerializeField] private float radius = 9f;
                 [SerializeField] private LayerMask layers = ~0;

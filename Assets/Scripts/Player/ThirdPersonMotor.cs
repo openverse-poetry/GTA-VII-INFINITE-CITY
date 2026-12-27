@@ -1,31 +1,9 @@
 using UnityEngine;
-
 namespace InfiniteCity.Player {
-    [RequireComponent(typeof(CharacterController))]
-    public sealed class ThirdPersonMotor : MonoBehaviour {
-        [SerializeField] Transform cameraTransform;
-        [SerializeField] float walkSpeed = 4.5f, sprintSpeed = 7.2f, rotationSharpness = 14f;
-        [SerializeField] float gravity = -24f, jumpHeight = 1.15f;
-        CharacterController controller; Vector3 verticalVelocity;
-        void Awake() { controller = GetComponent<CharacterController>(); }
-        void Update() {
-            if (Time.timeScale == 0f) return;
-            Vector2 input = new Vector2(Input.GetAxisRaw("Horizontal"), Input.GetAxisRaw("Vertical"));
-            input = Vector2.ClampMagnitude(input, 1f);
-            Vector3 forward = cameraTransform ? Vector3.ProjectOnPlane(cameraTransform.forward, Vector3.up).normalized : transform.forward;
-            Vector3 right = cameraTransform ? Vector3.ProjectOnPlane(cameraTransform.right, Vector3.up).normalized : transform.right;
-            Vector3 direction = right * input.x + forward * input.y;
-            if (direction.sqrMagnitude > .001f) {
-                Quaternion target = Quaternion.LookRotation(direction, Vector3.up);
-                transform.rotation = Quaternion.Slerp(transform.rotation, target, rotationSharpness * Time.deltaTime);
-            }
-            float speed = Input.GetKey(KeyCode.LeftShift) ? sprintSpeed : walkSpeed;
-            controller.Move(direction * speed * Time.deltaTime);
-            if (controller.isGrounded && verticalVelocity.y < 0) verticalVelocity.y = -2f;
-            if (controller.isGrounded && Input.GetButtonDown("Jump")) verticalVelocity.y = Mathf.Sqrt(jumpHeight * -2f * gravity);
-            verticalVelocity.y += gravity * Time.deltaTime;
-            controller.Move(verticalVelocity * Time.deltaTime);
-        }
-        public void SetCamera(Transform value) { cameraTransform = value; }
-    }
+ [RequireComponent(typeof(CharacterController))] public sealed class ThirdPersonMotor:MonoBehaviour {
+  [SerializeField] private Transform cameraTransform; [SerializeField,Min(0)] private float walkSpeed=4f,sprintSpeed=7f,turnSharpness=12f,jumpHeight=1.2f,gravity=-20f;
+  private CharacterController controller; private float verticalSpeed;
+  private void Awake(){controller=GetComponent<CharacterController>(); if(cameraTransform==null&&Camera.main!=null)cameraTransform=Camera.main.transform;}
+  private void Update(){if(cameraTransform==null)return; float x=Input.GetAxisRaw("Horizontal"),z=Input.GetAxisRaw("Vertical"); Vector3 forward=Vector3.ProjectOnPlane(cameraTransform.forward,Vector3.up).normalized; Vector3 right=Vector3.ProjectOnPlane(cameraTransform.right,Vector3.up).normalized; Vector3 move=Vector3.ClampMagnitude(forward*z+right*x,1f); if(controller.isGrounded){verticalSpeed=-2f;if(Input.GetButtonDown("Jump"))verticalSpeed=Mathf.Sqrt(jumpHeight*-2f*gravity);} verticalSpeed+=gravity*Time.deltaTime; controller.Move((move*(Input.GetKey(KeyCode.LeftShift)?sprintSpeed:walkSpeed)+Vector3.up*verticalSpeed)*Time.deltaTime); if(move.sqrMagnitude>0.001f){Quaternion target=Quaternion.LookRotation(move);transform.rotation=Quaternion.Slerp(transform.rotation,target,turnSharpness*Time.deltaTime);}}
+ }
 }

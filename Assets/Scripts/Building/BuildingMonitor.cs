@@ -4,7 +4,7 @@ using UnityEngine;
 namespace InfiniteCity.Building
 {
     [DisallowMultipleComponent]
-    public sealed class BuildingMonitor : MonoBehaviour
+    public class BuildingMonitor : MonoBehaviour
     {
         [SerializeField] private float interval = 0.6f;
                 private float elapsed;
