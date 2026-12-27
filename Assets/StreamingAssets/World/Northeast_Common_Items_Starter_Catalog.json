@@ -1,0 +1,10 @@
+{"schemaVersion":1,"catalogStatus":"starter_catalog_not_exhaustive","categories":{
+"household":["Chair","Sofa","Dining table","Bed","Mattress","Wardrobe","Bookshelf","Desk","Lamp","Mirror","Curtains","Rug","Clock","Television","Remote control","Refrigerator","Microwave","Toaster","Coffee maker","Vacuum cleaner","Washing machine","Dryer","Dishware","Cutlery","Cooking pot","Pan","Trash bin","Fire extinguisher"],
+"tools":["Hammer","Screwdriver","Wrench","Pliers","Drill","Saw","Flashlight","Ladder","Extension cord","Toolbox","Padlock","Key ring","Batteries","Duct tape","Rope","Shovel","Rake","Garden hose"],
+"electronics":["Mobile phone","Laptop","Tablet","Desktop computer","Camera","Headphones","Game console","Router","Portable speaker","USB drive","Power bank"],
+"personal":["Wallet","Backpack","Purse","Coat","Shoes","Watch","Glasses","Umbrella","Book","Notebook","Pen","Passport","Mail","Photograph","Jewelry"],
+"food":["Bread","Milk","Eggs","Cheese","Apples","Bananas","Potatoes","Rice","Pasta","Canned food","Coffee","Tea","Bottled water","Juice","Soft drink","Frozen meal"],
+"outdoor_vehicle":["Bicycle","Scooter","Car tire","Car battery","License plate","Fuel can","Fishing rod","Tackle box","Tent","Sleeping bag","Cooler","Camping stove","Binoculars"],
+"medical_safety":["First aid kit","Bandage","Thermometer","Medicine bottle","Inhaler","Work gloves","Safety helmet","Protective goggles","Smoke detector"],
+"documents_collectibles":["Receipt","Invoice","Newspaper","Magazine","Map","Business card","Legal document","Coin","Trading card","Antique","Art object","Family heirloom"]
+}}

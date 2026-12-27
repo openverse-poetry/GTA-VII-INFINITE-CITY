@@ -1,0 +1,14 @@
+{
+"schemaVersion":1,"region":"US_NORTHEAST","catalogStatus":"starter_species_not_exhaustive",
+"sourcePolicy":"Verify occurrence, seasonality and legal status against authoritative biodiversity records before release.",
+"groups":{
+"mammals":["White-tailed deer","Eastern gray squirrel","Eastern cottontail","Raccoon","Virginia opossum","Striped skunk","Groundhog","Red fox","Coyote","Black bear","Bobcat","River otter","Beaver","Muskrat","White-footed mouse","Eastern chipmunk","Big brown bat","Little brown bat"],
+"birds":["American robin","Northern cardinal","Blue jay","American crow","Common grackle","Mourning dove","Wild turkey","Canada goose","Mallard","Great blue heron","Bald eagle","Red-tailed hawk","Peregrine falcon","Downy woodpecker","Pileated woodpecker","Black-capped chickadee","House sparrow","European starling","Herring gull","Osprey"],
+"fish":["Largemouth bass","Smallmouth bass","Yellow perch","Walleye","Chain pickerel","Northern pike","Brook trout","Brown trout","Rainbow trout","Atlantic salmon","American eel","Striped bass","Bluefish","Summer flounder","Bluegill","Common carp","Channel catfish"],
+"reptiles":["Common snapping turtle","Painted turtle","Eastern box turtle","Common garter snake","Eastern rat snake","Northern water snake"],
+"amphibians":["American bullfrog","Green frog","Spring peeper","American toad","Eastern newt","Spotted salamander"],
+"insects":["Monarch butterfly","Eastern tiger swallowtail","Cabbage white","Common eastern bumble bee","Honey bee","Eastern carpenter bee","European paper wasp","Firefly","Seven-spotted lady beetle","Japanese beetle","Periodical cicada","Annual cicada","Mosquito","Dragonfly","Housefly","Ant","Praying mantis"],
+"arachnids":["Black-and-yellow garden spider","Cross orbweaver","Wolf spider","Jumping spider","Blacklegged tick"],
+"introduced_or_feral":["Feral cat","Feral pigeon","Norway rat","House mouse","Mute swan"],
+"domestic_and_captive_exotics":["Dog","Domestic cat","Horse","Donkey","Goat","Sheep","Pig","Chicken","Duck","Turkey","Rabbit","Guinea pig","Ferret","Budgerigar","Cockatiel","Ball python","Bearded dragon","Leopard gecko","Goldfish","Koi","Axolotl","Tarantula"]
+}}
