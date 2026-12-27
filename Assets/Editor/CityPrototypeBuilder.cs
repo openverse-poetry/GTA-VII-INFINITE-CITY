@@ -83,7 +83,7 @@ namespace InfiniteCity.EditorTools
             go.tag="Player"; go.transform.position=new Vector3(3,1,3);
             var controller=go.GetComponent<CharacterController>(); controller.height=1.8f; controller.radius=.38f; controller.center=new Vector3(0,.9f,0);
             var body=Make("Player Visual",PrimitiveType.Capsule,new Vector3(0,0,0),Vector3.one,new Color(.18f,.55f,.9f));
-            body.transform.SetParent(go.transform,false); body.transform.localPosition=new Vector3(0,0,0);
+            body.transform.SetParent(go.transform,false); body.transform.localPosition=new Vector3(0,0,0);\n            Object.DestroyImmediate(body.GetComponent<Collider>());
             return go;
         }
         private static void CreateServices(Transform player)
@@ -102,7 +102,7 @@ namespace InfiniteCity.EditorTools
             var cameraObject=new GameObject("Main Camera",typeof(Camera),typeof(AudioListener),typeof(ThirdPersonCamera));
             cameraObject.tag="MainCamera";
             cameraObject.transform.position=target.position+new Vector3(0,3,-6);
-            cameraObject.GetComponent<ThirdPersonCamera>().SetTarget(target);
+            cameraObject.GetComponent<ThirdPersonCamera>().SetTarget(target);\n            var motor=target.GetComponent<ThirdPersonMotor>();\n            if(motor!=null) motor.SetCamera(cameraObject.transform);
         }
         private static void CreatePickups()
         {
