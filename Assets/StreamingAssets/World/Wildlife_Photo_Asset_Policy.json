@@ -1,0 +1,10 @@
+{
+ "schemaVersion":1,
+ "purpose":"Metadata contract for real wildlife reference photography used by the game asset pipeline.",
+ "policy":"Do not commit scraped images without verified rights. Each image must retain creator, source URL, exact license, attribution text, derivative permission and commercial-use permission.",
+ "acceptedSources":["Wikimedia Commons (verify each file license)","iNaturalist observations (verify photo license per observation)","USGS and other public agencies (verify item-specific terms)","NOAA photo libraries (verify item-specific terms)"],
+ "requiredFields":["assetId","speciesId","photographer","license","sourcePage","localAssetPath","attribution","commercialUseAllowed","derivativesAllowed","verified"],
+ "recommendedFormats":["jpg","png","webp"],
+ "pipeline":{"thumbnailMaxDimension":1024,"runtimeTextureMaxDimension":2048,"preserveOriginalMetadata":true,"generateAttributionReport":true},
+ "status":"policy_and_metadata_schema_only_no_photographs_bundled"
+}
