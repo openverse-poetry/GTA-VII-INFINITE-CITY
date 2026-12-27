@@ -1,0 +1,3 @@
+using System;
+using UnityEngine;
+namespace InfiniteCity.Generated { public sealed class PlayerPositionSnapshot : MonoBehaviour { [SerializeField] string key="player.position"; public void Store(){PlayerPrefs.SetString(key,JsonUtility.ToJson(new Snapshot{position=transform.position,rotation=transform.rotation}));} public void Restore(){string s=PlayerPrefs.GetString(key,"");if(string.IsNullOrEmpty(s))return;var v=JsonUtility.FromJson<Snapshot>(s);transform.SetPositionAndRotation(v.position,v.rotation);} [System.Serializable] struct Snapshot{public Vector3 position;public Quaternion rotation;} } }
