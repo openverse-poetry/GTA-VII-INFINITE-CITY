@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "vehicles",
+  "description": "Gameplay data catalog for vehicles.",
+  "entries": [
+    {
+      "id": "vehicles-001",
+      "name": "vehicles 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "vehicles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "vehicles-002",
+      "name": "vehicles 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "vehicles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "vehicles-003",
+      "name": "vehicles 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "vehicles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "vehicles-004",
+      "name": "vehicles 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "vehicles",
+        "group-3"
+      ]
+    },
+    {
+      "id": "vehicles-005",
+      "name": "vehicles 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "vehicles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "vehicles-006",
+      "name": "vehicles 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "vehicles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "vehicles-007",
+      "name": "vehicles 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "vehicles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "vehicles-008",
+      "name": "vehicles 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "vehicles",
+        "group-3"
+      ]
+    },
+    {
+      "id": "vehicles-009",
+      "name": "vehicles 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "vehicles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "vehicles-010",
+      "name": "vehicles 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "vehicles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "vehicles-011",
+      "name": "vehicles 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "vehicles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "vehicles-012",
+      "name": "vehicles 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "vehicles",
+        "group-3"
+      ]
+    },
+    {
+      "id": "vehicles-013",
+      "name": "vehicles 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "vehicles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "vehicles-014",
+      "name": "vehicles 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "vehicles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "vehicles-015",
+      "name": "vehicles 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "vehicles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "vehicles-016",
+      "name": "vehicles 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "vehicles",
+        "group-3"
+      ]
+    },
+    {
+      "id": "vehicles-017",
+      "name": "vehicles 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "vehicles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "vehicles-018",
+      "name": "vehicles 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "vehicles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "vehicles-019",
+      "name": "vehicles 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "vehicles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "vehicles-020",
+      "name": "vehicles 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "vehicles",
+        "group-3"
+      ]
+    },
+    {
+      "id": "vehicles-021",
+      "name": "vehicles 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "vehicles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "vehicles-022",
+      "name": "vehicles 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "vehicles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "vehicles-023",
+      "name": "vehicles 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "vehicles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "vehicles-024",
+      "name": "vehicles 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "vehicles",
+        "group-3"
+      ]
+    }
+  ]
+}

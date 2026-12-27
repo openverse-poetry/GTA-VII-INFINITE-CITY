@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "fast_travel",
+  "description": "Gameplay data catalog for fast travel.",
+  "entries": [
+    {
+      "id": "fast_travel-001",
+      "name": "fast travel 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "fast_travel",
+        "group-0"
+      ]
+    },
+    {
+      "id": "fast_travel-002",
+      "name": "fast travel 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "fast_travel",
+        "group-1"
+      ]
+    },
+    {
+      "id": "fast_travel-003",
+      "name": "fast travel 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "fast_travel",
+        "group-2"
+      ]
+    },
+    {
+      "id": "fast_travel-004",
+      "name": "fast travel 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "fast_travel",
+        "group-3"
+      ]
+    },
+    {
+      "id": "fast_travel-005",
+      "name": "fast travel 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "fast_travel",
+        "group-0"
+      ]
+    },
+    {
+      "id": "fast_travel-006",
+      "name": "fast travel 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "fast_travel",
+        "group-1"
+      ]
+    },
+    {
+      "id": "fast_travel-007",
+      "name": "fast travel 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "fast_travel",
+        "group-2"
+      ]
+    },
+    {
+      "id": "fast_travel-008",
+      "name": "fast travel 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "fast_travel",
+        "group-3"
+      ]
+    },
+    {
+      "id": "fast_travel-009",
+      "name": "fast travel 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "fast_travel",
+        "group-0"
+      ]
+    },
+    {
+      "id": "fast_travel-010",
+      "name": "fast travel 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "fast_travel",
+        "group-1"
+      ]
+    },
+    {
+      "id": "fast_travel-011",
+      "name": "fast travel 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "fast_travel",
+        "group-2"
+      ]
+    },
+    {
+      "id": "fast_travel-012",
+      "name": "fast travel 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "fast_travel",
+        "group-3"
+      ]
+    },
+    {
+      "id": "fast_travel-013",
+      "name": "fast travel 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "fast_travel",
+        "group-0"
+      ]
+    },
+    {
+      "id": "fast_travel-014",
+      "name": "fast travel 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "fast_travel",
+        "group-1"
+      ]
+    },
+    {
+      "id": "fast_travel-015",
+      "name": "fast travel 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "fast_travel",
+        "group-2"
+      ]
+    },
+    {
+      "id": "fast_travel-016",
+      "name": "fast travel 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "fast_travel",
+        "group-3"
+      ]
+    },
+    {
+      "id": "fast_travel-017",
+      "name": "fast travel 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "fast_travel",
+        "group-0"
+      ]
+    },
+    {
+      "id": "fast_travel-018",
+      "name": "fast travel 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "fast_travel",
+        "group-1"
+      ]
+    },
+    {
+      "id": "fast_travel-019",
+      "name": "fast travel 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "fast_travel",
+        "group-2"
+      ]
+    },
+    {
+      "id": "fast_travel-020",
+      "name": "fast travel 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "fast_travel",
+        "group-3"
+      ]
+    },
+    {
+      "id": "fast_travel-021",
+      "name": "fast travel 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "fast_travel",
+        "group-0"
+      ]
+    },
+    {
+      "id": "fast_travel-022",
+      "name": "fast travel 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "fast_travel",
+        "group-1"
+      ]
+    },
+    {
+      "id": "fast_travel-023",
+      "name": "fast travel 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "fast_travel",
+        "group-2"
+      ]
+    },
+    {
+      "id": "fast_travel-024",
+      "name": "fast travel 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "fast_travel",
+        "group-3"
+      ]
+    }
+  ]
+}

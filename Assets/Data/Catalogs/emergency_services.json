@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "emergency_services",
+  "description": "Gameplay data catalog for emergency services.",
+  "entries": [
+    {
+      "id": "emergency_services-001",
+      "name": "emergency services 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "emergency_services",
+        "group-0"
+      ]
+    },
+    {
+      "id": "emergency_services-002",
+      "name": "emergency services 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "emergency_services",
+        "group-1"
+      ]
+    },
+    {
+      "id": "emergency_services-003",
+      "name": "emergency services 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "emergency_services",
+        "group-2"
+      ]
+    },
+    {
+      "id": "emergency_services-004",
+      "name": "emergency services 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "emergency_services",
+        "group-3"
+      ]
+    },
+    {
+      "id": "emergency_services-005",
+      "name": "emergency services 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "emergency_services",
+        "group-0"
+      ]
+    },
+    {
+      "id": "emergency_services-006",
+      "name": "emergency services 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "emergency_services",
+        "group-1"
+      ]
+    },
+    {
+      "id": "emergency_services-007",
+      "name": "emergency services 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "emergency_services",
+        "group-2"
+      ]
+    },
+    {
+      "id": "emergency_services-008",
+      "name": "emergency services 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "emergency_services",
+        "group-3"
+      ]
+    },
+    {
+      "id": "emergency_services-009",
+      "name": "emergency services 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "emergency_services",
+        "group-0"
+      ]
+    },
+    {
+      "id": "emergency_services-010",
+      "name": "emergency services 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "emergency_services",
+        "group-1"
+      ]
+    },
+    {
+      "id": "emergency_services-011",
+      "name": "emergency services 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "emergency_services",
+        "group-2"
+      ]
+    },
+    {
+      "id": "emergency_services-012",
+      "name": "emergency services 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "emergency_services",
+        "group-3"
+      ]
+    },
+    {
+      "id": "emergency_services-013",
+      "name": "emergency services 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "emergency_services",
+        "group-0"
+      ]
+    },
+    {
+      "id": "emergency_services-014",
+      "name": "emergency services 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "emergency_services",
+        "group-1"
+      ]
+    },
+    {
+      "id": "emergency_services-015",
+      "name": "emergency services 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "emergency_services",
+        "group-2"
+      ]
+    },
+    {
+      "id": "emergency_services-016",
+      "name": "emergency services 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "emergency_services",
+        "group-3"
+      ]
+    },
+    {
+      "id": "emergency_services-017",
+      "name": "emergency services 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "emergency_services",
+        "group-0"
+      ]
+    },
+    {
+      "id": "emergency_services-018",
+      "name": "emergency services 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "emergency_services",
+        "group-1"
+      ]
+    },
+    {
+      "id": "emergency_services-019",
+      "name": "emergency services 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "emergency_services",
+        "group-2"
+      ]
+    },
+    {
+      "id": "emergency_services-020",
+      "name": "emergency services 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "emergency_services",
+        "group-3"
+      ]
+    },
+    {
+      "id": "emergency_services-021",
+      "name": "emergency services 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "emergency_services",
+        "group-0"
+      ]
+    },
+    {
+      "id": "emergency_services-022",
+      "name": "emergency services 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "emergency_services",
+        "group-1"
+      ]
+    },
+    {
+      "id": "emergency_services-023",
+      "name": "emergency services 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "emergency_services",
+        "group-2"
+      ]
+    },
+    {
+      "id": "emergency_services-024",
+      "name": "emergency services 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "emergency_services",
+        "group-3"
+      ]
+    }
+  ]
+}

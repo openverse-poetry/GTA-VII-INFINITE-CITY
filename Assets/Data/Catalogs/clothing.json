@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "clothing",
+  "description": "Gameplay data catalog for clothing.",
+  "entries": [
+    {
+      "id": "clothing-001",
+      "name": "clothing 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "clothing",
+        "group-0"
+      ]
+    },
+    {
+      "id": "clothing-002",
+      "name": "clothing 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "clothing",
+        "group-1"
+      ]
+    },
+    {
+      "id": "clothing-003",
+      "name": "clothing 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "clothing",
+        "group-2"
+      ]
+    },
+    {
+      "id": "clothing-004",
+      "name": "clothing 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "clothing",
+        "group-3"
+      ]
+    },
+    {
+      "id": "clothing-005",
+      "name": "clothing 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "clothing",
+        "group-0"
+      ]
+    },
+    {
+      "id": "clothing-006",
+      "name": "clothing 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "clothing",
+        "group-1"
+      ]
+    },
+    {
+      "id": "clothing-007",
+      "name": "clothing 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "clothing",
+        "group-2"
+      ]
+    },
+    {
+      "id": "clothing-008",
+      "name": "clothing 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "clothing",
+        "group-3"
+      ]
+    },
+    {
+      "id": "clothing-009",
+      "name": "clothing 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "clothing",
+        "group-0"
+      ]
+    },
+    {
+      "id": "clothing-010",
+      "name": "clothing 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "clothing",
+        "group-1"
+      ]
+    },
+    {
+      "id": "clothing-011",
+      "name": "clothing 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "clothing",
+        "group-2"
+      ]
+    },
+    {
+      "id": "clothing-012",
+      "name": "clothing 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "clothing",
+        "group-3"
+      ]
+    },
+    {
+      "id": "clothing-013",
+      "name": "clothing 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "clothing",
+        "group-0"
+      ]
+    },
+    {
+      "id": "clothing-014",
+      "name": "clothing 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "clothing",
+        "group-1"
+      ]
+    },
+    {
+      "id": "clothing-015",
+      "name": "clothing 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "clothing",
+        "group-2"
+      ]
+    },
+    {
+      "id": "clothing-016",
+      "name": "clothing 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "clothing",
+        "group-3"
+      ]
+    },
+    {
+      "id": "clothing-017",
+      "name": "clothing 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "clothing",
+        "group-0"
+      ]
+    },
+    {
+      "id": "clothing-018",
+      "name": "clothing 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "clothing",
+        "group-1"
+      ]
+    },
+    {
+      "id": "clothing-019",
+      "name": "clothing 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "clothing",
+        "group-2"
+      ]
+    },
+    {
+      "id": "clothing-020",
+      "name": "clothing 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "clothing",
+        "group-3"
+      ]
+    },
+    {
+      "id": "clothing-021",
+      "name": "clothing 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "clothing",
+        "group-0"
+      ]
+    },
+    {
+      "id": "clothing-022",
+      "name": "clothing 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "clothing",
+        "group-1"
+      ]
+    },
+    {
+      "id": "clothing-023",
+      "name": "clothing 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "clothing",
+        "group-2"
+      ]
+    },
+    {
+      "id": "clothing-024",
+      "name": "clothing 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "clothing",
+        "group-3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "radio_stations",
+  "description": "Gameplay data catalog for radio stations.",
+  "entries": [
+    {
+      "id": "radio_stations-001",
+      "name": "radio stations 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "radio_stations",
+        "group-0"
+      ]
+    },
+    {
+      "id": "radio_stations-002",
+      "name": "radio stations 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "radio_stations",
+        "group-1"
+      ]
+    },
+    {
+      "id": "radio_stations-003",
+      "name": "radio stations 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "radio_stations",
+        "group-2"
+      ]
+    },
+    {
+      "id": "radio_stations-004",
+      "name": "radio stations 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "radio_stations",
+        "group-3"
+      ]
+    },
+    {
+      "id": "radio_stations-005",
+      "name": "radio stations 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "radio_stations",
+        "group-0"
+      ]
+    },
+    {
+      "id": "radio_stations-006",
+      "name": "radio stations 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "radio_stations",
+        "group-1"
+      ]
+    },
+    {
+      "id": "radio_stations-007",
+      "name": "radio stations 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "radio_stations",
+        "group-2"
+      ]
+    },
+    {
+      "id": "radio_stations-008",
+      "name": "radio stations 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "radio_stations",
+        "group-3"
+      ]
+    },
+    {
+      "id": "radio_stations-009",
+      "name": "radio stations 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "radio_stations",
+        "group-0"
+      ]
+    },
+    {
+      "id": "radio_stations-010",
+      "name": "radio stations 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "radio_stations",
+        "group-1"
+      ]
+    },
+    {
+      "id": "radio_stations-011",
+      "name": "radio stations 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "radio_stations",
+        "group-2"
+      ]
+    },
+    {
+      "id": "radio_stations-012",
+      "name": "radio stations 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "radio_stations",
+        "group-3"
+      ]
+    },
+    {
+      "id": "radio_stations-013",
+      "name": "radio stations 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "radio_stations",
+        "group-0"
+      ]
+    },
+    {
+      "id": "radio_stations-014",
+      "name": "radio stations 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "radio_stations",
+        "group-1"
+      ]
+    },
+    {
+      "id": "radio_stations-015",
+      "name": "radio stations 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "radio_stations",
+        "group-2"
+      ]
+    },
+    {
+      "id": "radio_stations-016",
+      "name": "radio stations 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "radio_stations",
+        "group-3"
+      ]
+    },
+    {
+      "id": "radio_stations-017",
+      "name": "radio stations 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "radio_stations",
+        "group-0"
+      ]
+    },
+    {
+      "id": "radio_stations-018",
+      "name": "radio stations 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "radio_stations",
+        "group-1"
+      ]
+    },
+    {
+      "id": "radio_stations-019",
+      "name": "radio stations 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "radio_stations",
+        "group-2"
+      ]
+    },
+    {
+      "id": "radio_stations-020",
+      "name": "radio stations 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "radio_stations",
+        "group-3"
+      ]
+    },
+    {
+      "id": "radio_stations-021",
+      "name": "radio stations 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "radio_stations",
+        "group-0"
+      ]
+    },
+    {
+      "id": "radio_stations-022",
+      "name": "radio stations 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "radio_stations",
+        "group-1"
+      ]
+    },
+    {
+      "id": "radio_stations-023",
+      "name": "radio stations 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "radio_stations",
+        "group-2"
+      ]
+    },
+    {
+      "id": "radio_stations-024",
+      "name": "radio stations 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "radio_stations",
+        "group-3"
+      ]
+    }
+  ]
+}

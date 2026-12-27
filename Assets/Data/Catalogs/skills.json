@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "skills",
+  "description": "Gameplay data catalog for skills.",
+  "entries": [
+    {
+      "id": "skills-001",
+      "name": "skills 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "skills",
+        "group-0"
+      ]
+    },
+    {
+      "id": "skills-002",
+      "name": "skills 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "skills",
+        "group-1"
+      ]
+    },
+    {
+      "id": "skills-003",
+      "name": "skills 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "skills",
+        "group-2"
+      ]
+    },
+    {
+      "id": "skills-004",
+      "name": "skills 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "skills",
+        "group-3"
+      ]
+    },
+    {
+      "id": "skills-005",
+      "name": "skills 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "skills",
+        "group-0"
+      ]
+    },
+    {
+      "id": "skills-006",
+      "name": "skills 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "skills",
+        "group-1"
+      ]
+    },
+    {
+      "id": "skills-007",
+      "name": "skills 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "skills",
+        "group-2"
+      ]
+    },
+    {
+      "id": "skills-008",
+      "name": "skills 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "skills",
+        "group-3"
+      ]
+    },
+    {
+      "id": "skills-009",
+      "name": "skills 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "skills",
+        "group-0"
+      ]
+    },
+    {
+      "id": "skills-010",
+      "name": "skills 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "skills",
+        "group-1"
+      ]
+    },
+    {
+      "id": "skills-011",
+      "name": "skills 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "skills",
+        "group-2"
+      ]
+    },
+    {
+      "id": "skills-012",
+      "name": "skills 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "skills",
+        "group-3"
+      ]
+    },
+    {
+      "id": "skills-013",
+      "name": "skills 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "skills",
+        "group-0"
+      ]
+    },
+    {
+      "id": "skills-014",
+      "name": "skills 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "skills",
+        "group-1"
+      ]
+    },
+    {
+      "id": "skills-015",
+      "name": "skills 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "skills",
+        "group-2"
+      ]
+    },
+    {
+      "id": "skills-016",
+      "name": "skills 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "skills",
+        "group-3"
+      ]
+    },
+    {
+      "id": "skills-017",
+      "name": "skills 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "skills",
+        "group-0"
+      ]
+    },
+    {
+      "id": "skills-018",
+      "name": "skills 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "skills",
+        "group-1"
+      ]
+    },
+    {
+      "id": "skills-019",
+      "name": "skills 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "skills",
+        "group-2"
+      ]
+    },
+    {
+      "id": "skills-020",
+      "name": "skills 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "skills",
+        "group-3"
+      ]
+    },
+    {
+      "id": "skills-021",
+      "name": "skills 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "skills",
+        "group-0"
+      ]
+    },
+    {
+      "id": "skills-022",
+      "name": "skills 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "skills",
+        "group-1"
+      ]
+    },
+    {
+      "id": "skills-023",
+      "name": "skills 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "skills",
+        "group-2"
+      ]
+    },
+    {
+      "id": "skills-024",
+      "name": "skills 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "skills",
+        "group-3"
+      ]
+    }
+  ]
+}

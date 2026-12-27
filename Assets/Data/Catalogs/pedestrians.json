@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "pedestrians",
+  "description": "Gameplay data catalog for pedestrians.",
+  "entries": [
+    {
+      "id": "pedestrians-001",
+      "name": "pedestrians 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "pedestrians",
+        "group-0"
+      ]
+    },
+    {
+      "id": "pedestrians-002",
+      "name": "pedestrians 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "pedestrians",
+        "group-1"
+      ]
+    },
+    {
+      "id": "pedestrians-003",
+      "name": "pedestrians 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "pedestrians",
+        "group-2"
+      ]
+    },
+    {
+      "id": "pedestrians-004",
+      "name": "pedestrians 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "pedestrians",
+        "group-3"
+      ]
+    },
+    {
+      "id": "pedestrians-005",
+      "name": "pedestrians 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "pedestrians",
+        "group-0"
+      ]
+    },
+    {
+      "id": "pedestrians-006",
+      "name": "pedestrians 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "pedestrians",
+        "group-1"
+      ]
+    },
+    {
+      "id": "pedestrians-007",
+      "name": "pedestrians 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "pedestrians",
+        "group-2"
+      ]
+    },
+    {
+      "id": "pedestrians-008",
+      "name": "pedestrians 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "pedestrians",
+        "group-3"
+      ]
+    },
+    {
+      "id": "pedestrians-009",
+      "name": "pedestrians 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "pedestrians",
+        "group-0"
+      ]
+    },
+    {
+      "id": "pedestrians-010",
+      "name": "pedestrians 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "pedestrians",
+        "group-1"
+      ]
+    },
+    {
+      "id": "pedestrians-011",
+      "name": "pedestrians 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "pedestrians",
+        "group-2"
+      ]
+    },
+    {
+      "id": "pedestrians-012",
+      "name": "pedestrians 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "pedestrians",
+        "group-3"
+      ]
+    },
+    {
+      "id": "pedestrians-013",
+      "name": "pedestrians 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "pedestrians",
+        "group-0"
+      ]
+    },
+    {
+      "id": "pedestrians-014",
+      "name": "pedestrians 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "pedestrians",
+        "group-1"
+      ]
+    },
+    {
+      "id": "pedestrians-015",
+      "name": "pedestrians 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "pedestrians",
+        "group-2"
+      ]
+    },
+    {
+      "id": "pedestrians-016",
+      "name": "pedestrians 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "pedestrians",
+        "group-3"
+      ]
+    },
+    {
+      "id": "pedestrians-017",
+      "name": "pedestrians 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "pedestrians",
+        "group-0"
+      ]
+    },
+    {
+      "id": "pedestrians-018",
+      "name": "pedestrians 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "pedestrians",
+        "group-1"
+      ]
+    },
+    {
+      "id": "pedestrians-019",
+      "name": "pedestrians 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "pedestrians",
+        "group-2"
+      ]
+    },
+    {
+      "id": "pedestrians-020",
+      "name": "pedestrians 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "pedestrians",
+        "group-3"
+      ]
+    },
+    {
+      "id": "pedestrians-021",
+      "name": "pedestrians 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "pedestrians",
+        "group-0"
+      ]
+    },
+    {
+      "id": "pedestrians-022",
+      "name": "pedestrians 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "pedestrians",
+        "group-1"
+      ]
+    },
+    {
+      "id": "pedestrians-023",
+      "name": "pedestrians 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "pedestrians",
+        "group-2"
+      ]
+    },
+    {
+      "id": "pedestrians-024",
+      "name": "pedestrians 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "pedestrians",
+        "group-3"
+      ]
+    }
+  ]
+}

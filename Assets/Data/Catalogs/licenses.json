@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "licenses",
+  "description": "Gameplay data catalog for licenses.",
+  "entries": [
+    {
+      "id": "licenses-001",
+      "name": "licenses 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "licenses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "licenses-002",
+      "name": "licenses 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "licenses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "licenses-003",
+      "name": "licenses 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "licenses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "licenses-004",
+      "name": "licenses 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "licenses",
+        "group-3"
+      ]
+    },
+    {
+      "id": "licenses-005",
+      "name": "licenses 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "licenses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "licenses-006",
+      "name": "licenses 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "licenses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "licenses-007",
+      "name": "licenses 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "licenses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "licenses-008",
+      "name": "licenses 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "licenses",
+        "group-3"
+      ]
+    },
+    {
+      "id": "licenses-009",
+      "name": "licenses 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "licenses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "licenses-010",
+      "name": "licenses 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "licenses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "licenses-011",
+      "name": "licenses 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "licenses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "licenses-012",
+      "name": "licenses 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "licenses",
+        "group-3"
+      ]
+    },
+    {
+      "id": "licenses-013",
+      "name": "licenses 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "licenses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "licenses-014",
+      "name": "licenses 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "licenses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "licenses-015",
+      "name": "licenses 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "licenses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "licenses-016",
+      "name": "licenses 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "licenses",
+        "group-3"
+      ]
+    },
+    {
+      "id": "licenses-017",
+      "name": "licenses 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "licenses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "licenses-018",
+      "name": "licenses 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "licenses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "licenses-019",
+      "name": "licenses 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "licenses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "licenses-020",
+      "name": "licenses 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "licenses",
+        "group-3"
+      ]
+    },
+    {
+      "id": "licenses-021",
+      "name": "licenses 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "licenses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "licenses-022",
+      "name": "licenses 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "licenses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "licenses-023",
+      "name": "licenses 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "licenses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "licenses-024",
+      "name": "licenses 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "licenses",
+        "group-3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "crafting",
+  "description": "Gameplay data catalog for crafting.",
+  "entries": [
+    {
+      "id": "crafting-001",
+      "name": "crafting 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "crafting",
+        "group-0"
+      ]
+    },
+    {
+      "id": "crafting-002",
+      "name": "crafting 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "crafting",
+        "group-1"
+      ]
+    },
+    {
+      "id": "crafting-003",
+      "name": "crafting 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "crafting",
+        "group-2"
+      ]
+    },
+    {
+      "id": "crafting-004",
+      "name": "crafting 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "crafting",
+        "group-3"
+      ]
+    },
+    {
+      "id": "crafting-005",
+      "name": "crafting 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "crafting",
+        "group-0"
+      ]
+    },
+    {
+      "id": "crafting-006",
+      "name": "crafting 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "crafting",
+        "group-1"
+      ]
+    },
+    {
+      "id": "crafting-007",
+      "name": "crafting 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "crafting",
+        "group-2"
+      ]
+    },
+    {
+      "id": "crafting-008",
+      "name": "crafting 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "crafting",
+        "group-3"
+      ]
+    },
+    {
+      "id": "crafting-009",
+      "name": "crafting 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "crafting",
+        "group-0"
+      ]
+    },
+    {
+      "id": "crafting-010",
+      "name": "crafting 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "crafting",
+        "group-1"
+      ]
+    },
+    {
+      "id": "crafting-011",
+      "name": "crafting 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "crafting",
+        "group-2"
+      ]
+    },
+    {
+      "id": "crafting-012",
+      "name": "crafting 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "crafting",
+        "group-3"
+      ]
+    },
+    {
+      "id": "crafting-013",
+      "name": "crafting 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "crafting",
+        "group-0"
+      ]
+    },
+    {
+      "id": "crafting-014",
+      "name": "crafting 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "crafting",
+        "group-1"
+      ]
+    },
+    {
+      "id": "crafting-015",
+      "name": "crafting 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "crafting",
+        "group-2"
+      ]
+    },
+    {
+      "id": "crafting-016",
+      "name": "crafting 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "crafting",
+        "group-3"
+      ]
+    },
+    {
+      "id": "crafting-017",
+      "name": "crafting 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "crafting",
+        "group-0"
+      ]
+    },
+    {
+      "id": "crafting-018",
+      "name": "crafting 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "crafting",
+        "group-1"
+      ]
+    },
+    {
+      "id": "crafting-019",
+      "name": "crafting 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "crafting",
+        "group-2"
+      ]
+    },
+    {
+      "id": "crafting-020",
+      "name": "crafting 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "crafting",
+        "group-3"
+      ]
+    },
+    {
+      "id": "crafting-021",
+      "name": "crafting 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "crafting",
+        "group-0"
+      ]
+    },
+    {
+      "id": "crafting-022",
+      "name": "crafting 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "crafting",
+        "group-1"
+      ]
+    },
+    {
+      "id": "crafting-023",
+      "name": "crafting 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "crafting",
+        "group-2"
+      ]
+    },
+    {
+      "id": "crafting-024",
+      "name": "crafting 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "crafting",
+        "group-3"
+      ]
+    }
+  ]
+}

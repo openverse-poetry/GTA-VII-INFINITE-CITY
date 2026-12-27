@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "traffic_rules",
+  "description": "Gameplay data catalog for traffic rules.",
+  "entries": [
+    {
+      "id": "traffic_rules-001",
+      "name": "traffic rules 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "traffic_rules",
+        "group-0"
+      ]
+    },
+    {
+      "id": "traffic_rules-002",
+      "name": "traffic rules 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "traffic_rules",
+        "group-1"
+      ]
+    },
+    {
+      "id": "traffic_rules-003",
+      "name": "traffic rules 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "traffic_rules",
+        "group-2"
+      ]
+    },
+    {
+      "id": "traffic_rules-004",
+      "name": "traffic rules 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "traffic_rules",
+        "group-3"
+      ]
+    },
+    {
+      "id": "traffic_rules-005",
+      "name": "traffic rules 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "traffic_rules",
+        "group-0"
+      ]
+    },
+    {
+      "id": "traffic_rules-006",
+      "name": "traffic rules 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "traffic_rules",
+        "group-1"
+      ]
+    },
+    {
+      "id": "traffic_rules-007",
+      "name": "traffic rules 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "traffic_rules",
+        "group-2"
+      ]
+    },
+    {
+      "id": "traffic_rules-008",
+      "name": "traffic rules 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "traffic_rules",
+        "group-3"
+      ]
+    },
+    {
+      "id": "traffic_rules-009",
+      "name": "traffic rules 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "traffic_rules",
+        "group-0"
+      ]
+    },
+    {
+      "id": "traffic_rules-010",
+      "name": "traffic rules 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "traffic_rules",
+        "group-1"
+      ]
+    },
+    {
+      "id": "traffic_rules-011",
+      "name": "traffic rules 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "traffic_rules",
+        "group-2"
+      ]
+    },
+    {
+      "id": "traffic_rules-012",
+      "name": "traffic rules 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "traffic_rules",
+        "group-3"
+      ]
+    },
+    {
+      "id": "traffic_rules-013",
+      "name": "traffic rules 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "traffic_rules",
+        "group-0"
+      ]
+    },
+    {
+      "id": "traffic_rules-014",
+      "name": "traffic rules 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "traffic_rules",
+        "group-1"
+      ]
+    },
+    {
+      "id": "traffic_rules-015",
+      "name": "traffic rules 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "traffic_rules",
+        "group-2"
+      ]
+    },
+    {
+      "id": "traffic_rules-016",
+      "name": "traffic rules 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "traffic_rules",
+        "group-3"
+      ]
+    },
+    {
+      "id": "traffic_rules-017",
+      "name": "traffic rules 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "traffic_rules",
+        "group-0"
+      ]
+    },
+    {
+      "id": "traffic_rules-018",
+      "name": "traffic rules 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "traffic_rules",
+        "group-1"
+      ]
+    },
+    {
+      "id": "traffic_rules-019",
+      "name": "traffic rules 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "traffic_rules",
+        "group-2"
+      ]
+    },
+    {
+      "id": "traffic_rules-020",
+      "name": "traffic rules 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "traffic_rules",
+        "group-3"
+      ]
+    },
+    {
+      "id": "traffic_rules-021",
+      "name": "traffic rules 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "traffic_rules",
+        "group-0"
+      ]
+    },
+    {
+      "id": "traffic_rules-022",
+      "name": "traffic rules 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "traffic_rules",
+        "group-1"
+      ]
+    },
+    {
+      "id": "traffic_rules-023",
+      "name": "traffic rules 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "traffic_rules",
+        "group-2"
+      ]
+    },
+    {
+      "id": "traffic_rules-024",
+      "name": "traffic rules 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "traffic_rules",
+        "group-3"
+      ]
+    }
+  ]
+}

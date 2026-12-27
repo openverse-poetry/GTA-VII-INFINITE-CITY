@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "weather",
+  "description": "Gameplay data catalog for weather.",
+  "entries": [
+    {
+      "id": "weather-001",
+      "name": "weather 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "weather",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weather-002",
+      "name": "weather 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "weather",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weather-003",
+      "name": "weather 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "weather",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weather-004",
+      "name": "weather 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "weather",
+        "group-3"
+      ]
+    },
+    {
+      "id": "weather-005",
+      "name": "weather 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "weather",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weather-006",
+      "name": "weather 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "weather",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weather-007",
+      "name": "weather 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "weather",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weather-008",
+      "name": "weather 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "weather",
+        "group-3"
+      ]
+    },
+    {
+      "id": "weather-009",
+      "name": "weather 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "weather",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weather-010",
+      "name": "weather 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "weather",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weather-011",
+      "name": "weather 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "weather",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weather-012",
+      "name": "weather 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "weather",
+        "group-3"
+      ]
+    },
+    {
+      "id": "weather-013",
+      "name": "weather 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "weather",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weather-014",
+      "name": "weather 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "weather",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weather-015",
+      "name": "weather 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "weather",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weather-016",
+      "name": "weather 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "weather",
+        "group-3"
+      ]
+    },
+    {
+      "id": "weather-017",
+      "name": "weather 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "weather",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weather-018",
+      "name": "weather 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "weather",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weather-019",
+      "name": "weather 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "weather",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weather-020",
+      "name": "weather 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "weather",
+        "group-3"
+      ]
+    },
+    {
+      "id": "weather-021",
+      "name": "weather 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "weather",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weather-022",
+      "name": "weather 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "weather",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weather-023",
+      "name": "weather 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "weather",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weather-024",
+      "name": "weather 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "weather",
+        "group-3"
+      ]
+    }
+  ]
+}

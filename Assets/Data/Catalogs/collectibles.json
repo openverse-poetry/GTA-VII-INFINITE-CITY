@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "collectibles",
+  "description": "Gameplay data catalog for collectibles.",
+  "entries": [
+    {
+      "id": "collectibles-001",
+      "name": "collectibles 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "collectibles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "collectibles-002",
+      "name": "collectibles 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "collectibles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "collectibles-003",
+      "name": "collectibles 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "collectibles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "collectibles-004",
+      "name": "collectibles 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "collectibles",
+        "group-3"
+      ]
+    },
+    {
+      "id": "collectibles-005",
+      "name": "collectibles 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "collectibles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "collectibles-006",
+      "name": "collectibles 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "collectibles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "collectibles-007",
+      "name": "collectibles 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "collectibles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "collectibles-008",
+      "name": "collectibles 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "collectibles",
+        "group-3"
+      ]
+    },
+    {
+      "id": "collectibles-009",
+      "name": "collectibles 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "collectibles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "collectibles-010",
+      "name": "collectibles 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "collectibles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "collectibles-011",
+      "name": "collectibles 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "collectibles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "collectibles-012",
+      "name": "collectibles 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "collectibles",
+        "group-3"
+      ]
+    },
+    {
+      "id": "collectibles-013",
+      "name": "collectibles 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "collectibles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "collectibles-014",
+      "name": "collectibles 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "collectibles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "collectibles-015",
+      "name": "collectibles 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "collectibles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "collectibles-016",
+      "name": "collectibles 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "collectibles",
+        "group-3"
+      ]
+    },
+    {
+      "id": "collectibles-017",
+      "name": "collectibles 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "collectibles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "collectibles-018",
+      "name": "collectibles 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "collectibles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "collectibles-019",
+      "name": "collectibles 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "collectibles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "collectibles-020",
+      "name": "collectibles 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "collectibles",
+        "group-3"
+      ]
+    },
+    {
+      "id": "collectibles-021",
+      "name": "collectibles 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "collectibles",
+        "group-0"
+      ]
+    },
+    {
+      "id": "collectibles-022",
+      "name": "collectibles 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "collectibles",
+        "group-1"
+      ]
+    },
+    {
+      "id": "collectibles-023",
+      "name": "collectibles 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "collectibles",
+        "group-2"
+      ]
+    },
+    {
+      "id": "collectibles-024",
+      "name": "collectibles 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "collectibles",
+        "group-3"
+      ]
+    }
+  ]
+}

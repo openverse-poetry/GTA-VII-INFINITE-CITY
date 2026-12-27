@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "interiors",
+  "description": "Gameplay data catalog for interiors.",
+  "entries": [
+    {
+      "id": "interiors-001",
+      "name": "interiors 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "interiors",
+        "group-0"
+      ]
+    },
+    {
+      "id": "interiors-002",
+      "name": "interiors 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "interiors",
+        "group-1"
+      ]
+    },
+    {
+      "id": "interiors-003",
+      "name": "interiors 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "interiors",
+        "group-2"
+      ]
+    },
+    {
+      "id": "interiors-004",
+      "name": "interiors 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "interiors",
+        "group-3"
+      ]
+    },
+    {
+      "id": "interiors-005",
+      "name": "interiors 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "interiors",
+        "group-0"
+      ]
+    },
+    {
+      "id": "interiors-006",
+      "name": "interiors 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "interiors",
+        "group-1"
+      ]
+    },
+    {
+      "id": "interiors-007",
+      "name": "interiors 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "interiors",
+        "group-2"
+      ]
+    },
+    {
+      "id": "interiors-008",
+      "name": "interiors 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "interiors",
+        "group-3"
+      ]
+    },
+    {
+      "id": "interiors-009",
+      "name": "interiors 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "interiors",
+        "group-0"
+      ]
+    },
+    {
+      "id": "interiors-010",
+      "name": "interiors 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "interiors",
+        "group-1"
+      ]
+    },
+    {
+      "id": "interiors-011",
+      "name": "interiors 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "interiors",
+        "group-2"
+      ]
+    },
+    {
+      "id": "interiors-012",
+      "name": "interiors 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "interiors",
+        "group-3"
+      ]
+    },
+    {
+      "id": "interiors-013",
+      "name": "interiors 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "interiors",
+        "group-0"
+      ]
+    },
+    {
+      "id": "interiors-014",
+      "name": "interiors 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "interiors",
+        "group-1"
+      ]
+    },
+    {
+      "id": "interiors-015",
+      "name": "interiors 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "interiors",
+        "group-2"
+      ]
+    },
+    {
+      "id": "interiors-016",
+      "name": "interiors 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "interiors",
+        "group-3"
+      ]
+    },
+    {
+      "id": "interiors-017",
+      "name": "interiors 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "interiors",
+        "group-0"
+      ]
+    },
+    {
+      "id": "interiors-018",
+      "name": "interiors 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "interiors",
+        "group-1"
+      ]
+    },
+    {
+      "id": "interiors-019",
+      "name": "interiors 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "interiors",
+        "group-2"
+      ]
+    },
+    {
+      "id": "interiors-020",
+      "name": "interiors 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "interiors",
+        "group-3"
+      ]
+    },
+    {
+      "id": "interiors-021",
+      "name": "interiors 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "interiors",
+        "group-0"
+      ]
+    },
+    {
+      "id": "interiors-022",
+      "name": "interiors 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "interiors",
+        "group-1"
+      ]
+    },
+    {
+      "id": "interiors-023",
+      "name": "interiors 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "interiors",
+        "group-2"
+      ]
+    },
+    {
+      "id": "interiors-024",
+      "name": "interiors 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "interiors",
+        "group-3"
+      ]
+    }
+  ]
+}

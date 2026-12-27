@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "properties",
+  "description": "Gameplay data catalog for properties.",
+  "entries": [
+    {
+      "id": "properties-001",
+      "name": "properties 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "properties",
+        "group-0"
+      ]
+    },
+    {
+      "id": "properties-002",
+      "name": "properties 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "properties",
+        "group-1"
+      ]
+    },
+    {
+      "id": "properties-003",
+      "name": "properties 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "properties",
+        "group-2"
+      ]
+    },
+    {
+      "id": "properties-004",
+      "name": "properties 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "properties",
+        "group-3"
+      ]
+    },
+    {
+      "id": "properties-005",
+      "name": "properties 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "properties",
+        "group-0"
+      ]
+    },
+    {
+      "id": "properties-006",
+      "name": "properties 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "properties",
+        "group-1"
+      ]
+    },
+    {
+      "id": "properties-007",
+      "name": "properties 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "properties",
+        "group-2"
+      ]
+    },
+    {
+      "id": "properties-008",
+      "name": "properties 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "properties",
+        "group-3"
+      ]
+    },
+    {
+      "id": "properties-009",
+      "name": "properties 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "properties",
+        "group-0"
+      ]
+    },
+    {
+      "id": "properties-010",
+      "name": "properties 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "properties",
+        "group-1"
+      ]
+    },
+    {
+      "id": "properties-011",
+      "name": "properties 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "properties",
+        "group-2"
+      ]
+    },
+    {
+      "id": "properties-012",
+      "name": "properties 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "properties",
+        "group-3"
+      ]
+    },
+    {
+      "id": "properties-013",
+      "name": "properties 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "properties",
+        "group-0"
+      ]
+    },
+    {
+      "id": "properties-014",
+      "name": "properties 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "properties",
+        "group-1"
+      ]
+    },
+    {
+      "id": "properties-015",
+      "name": "properties 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "properties",
+        "group-2"
+      ]
+    },
+    {
+      "id": "properties-016",
+      "name": "properties 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "properties",
+        "group-3"
+      ]
+    },
+    {
+      "id": "properties-017",
+      "name": "properties 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "properties",
+        "group-0"
+      ]
+    },
+    {
+      "id": "properties-018",
+      "name": "properties 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "properties",
+        "group-1"
+      ]
+    },
+    {
+      "id": "properties-019",
+      "name": "properties 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "properties",
+        "group-2"
+      ]
+    },
+    {
+      "id": "properties-020",
+      "name": "properties 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "properties",
+        "group-3"
+      ]
+    },
+    {
+      "id": "properties-021",
+      "name": "properties 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "properties",
+        "group-0"
+      ]
+    },
+    {
+      "id": "properties-022",
+      "name": "properties 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "properties",
+        "group-1"
+      ]
+    },
+    {
+      "id": "properties-023",
+      "name": "properties 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "properties",
+        "group-2"
+      ]
+    },
+    {
+      "id": "properties-024",
+      "name": "properties 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "properties",
+        "group-3"
+      ]
+    }
+  ]
+}

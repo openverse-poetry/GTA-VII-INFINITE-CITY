@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "road_signs",
+  "description": "Gameplay data catalog for road signs.",
+  "entries": [
+    {
+      "id": "road_signs-001",
+      "name": "road signs 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "road_signs",
+        "group-0"
+      ]
+    },
+    {
+      "id": "road_signs-002",
+      "name": "road signs 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "road_signs",
+        "group-1"
+      ]
+    },
+    {
+      "id": "road_signs-003",
+      "name": "road signs 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "road_signs",
+        "group-2"
+      ]
+    },
+    {
+      "id": "road_signs-004",
+      "name": "road signs 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "road_signs",
+        "group-3"
+      ]
+    },
+    {
+      "id": "road_signs-005",
+      "name": "road signs 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "road_signs",
+        "group-0"
+      ]
+    },
+    {
+      "id": "road_signs-006",
+      "name": "road signs 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "road_signs",
+        "group-1"
+      ]
+    },
+    {
+      "id": "road_signs-007",
+      "name": "road signs 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "road_signs",
+        "group-2"
+      ]
+    },
+    {
+      "id": "road_signs-008",
+      "name": "road signs 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "road_signs",
+        "group-3"
+      ]
+    },
+    {
+      "id": "road_signs-009",
+      "name": "road signs 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "road_signs",
+        "group-0"
+      ]
+    },
+    {
+      "id": "road_signs-010",
+      "name": "road signs 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "road_signs",
+        "group-1"
+      ]
+    },
+    {
+      "id": "road_signs-011",
+      "name": "road signs 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "road_signs",
+        "group-2"
+      ]
+    },
+    {
+      "id": "road_signs-012",
+      "name": "road signs 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "road_signs",
+        "group-3"
+      ]
+    },
+    {
+      "id": "road_signs-013",
+      "name": "road signs 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "road_signs",
+        "group-0"
+      ]
+    },
+    {
+      "id": "road_signs-014",
+      "name": "road signs 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "road_signs",
+        "group-1"
+      ]
+    },
+    {
+      "id": "road_signs-015",
+      "name": "road signs 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "road_signs",
+        "group-2"
+      ]
+    },
+    {
+      "id": "road_signs-016",
+      "name": "road signs 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "road_signs",
+        "group-3"
+      ]
+    },
+    {
+      "id": "road_signs-017",
+      "name": "road signs 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "road_signs",
+        "group-0"
+      ]
+    },
+    {
+      "id": "road_signs-018",
+      "name": "road signs 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "road_signs",
+        "group-1"
+      ]
+    },
+    {
+      "id": "road_signs-019",
+      "name": "road signs 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "road_signs",
+        "group-2"
+      ]
+    },
+    {
+      "id": "road_signs-020",
+      "name": "road signs 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "road_signs",
+        "group-3"
+      ]
+    },
+    {
+      "id": "road_signs-021",
+      "name": "road signs 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "road_signs",
+        "group-0"
+      ]
+    },
+    {
+      "id": "road_signs-022",
+      "name": "road signs 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "road_signs",
+        "group-1"
+      ]
+    },
+    {
+      "id": "road_signs-023",
+      "name": "road signs 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "road_signs",
+        "group-2"
+      ]
+    },
+    {
+      "id": "road_signs-024",
+      "name": "road signs 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "road_signs",
+        "group-3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "shops",
+  "description": "Gameplay data catalog for shops.",
+  "entries": [
+    {
+      "id": "shops-001",
+      "name": "shops 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "shops",
+        "group-0"
+      ]
+    },
+    {
+      "id": "shops-002",
+      "name": "shops 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "shops",
+        "group-1"
+      ]
+    },
+    {
+      "id": "shops-003",
+      "name": "shops 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "shops",
+        "group-2"
+      ]
+    },
+    {
+      "id": "shops-004",
+      "name": "shops 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "shops",
+        "group-3"
+      ]
+    },
+    {
+      "id": "shops-005",
+      "name": "shops 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "shops",
+        "group-0"
+      ]
+    },
+    {
+      "id": "shops-006",
+      "name": "shops 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "shops",
+        "group-1"
+      ]
+    },
+    {
+      "id": "shops-007",
+      "name": "shops 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "shops",
+        "group-2"
+      ]
+    },
+    {
+      "id": "shops-008",
+      "name": "shops 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "shops",
+        "group-3"
+      ]
+    },
+    {
+      "id": "shops-009",
+      "name": "shops 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "shops",
+        "group-0"
+      ]
+    },
+    {
+      "id": "shops-010",
+      "name": "shops 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "shops",
+        "group-1"
+      ]
+    },
+    {
+      "id": "shops-011",
+      "name": "shops 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "shops",
+        "group-2"
+      ]
+    },
+    {
+      "id": "shops-012",
+      "name": "shops 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "shops",
+        "group-3"
+      ]
+    },
+    {
+      "id": "shops-013",
+      "name": "shops 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "shops",
+        "group-0"
+      ]
+    },
+    {
+      "id": "shops-014",
+      "name": "shops 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "shops",
+        "group-1"
+      ]
+    },
+    {
+      "id": "shops-015",
+      "name": "shops 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "shops",
+        "group-2"
+      ]
+    },
+    {
+      "id": "shops-016",
+      "name": "shops 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "shops",
+        "group-3"
+      ]
+    },
+    {
+      "id": "shops-017",
+      "name": "shops 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "shops",
+        "group-0"
+      ]
+    },
+    {
+      "id": "shops-018",
+      "name": "shops 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "shops",
+        "group-1"
+      ]
+    },
+    {
+      "id": "shops-019",
+      "name": "shops 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "shops",
+        "group-2"
+      ]
+    },
+    {
+      "id": "shops-020",
+      "name": "shops 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "shops",
+        "group-3"
+      ]
+    },
+    {
+      "id": "shops-021",
+      "name": "shops 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "shops",
+        "group-0"
+      ]
+    },
+    {
+      "id": "shops-022",
+      "name": "shops 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "shops",
+        "group-1"
+      ]
+    },
+    {
+      "id": "shops-023",
+      "name": "shops 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "shops",
+        "group-2"
+      ]
+    },
+    {
+      "id": "shops-024",
+      "name": "shops 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "shops",
+        "group-3"
+      ]
+    }
+  ]
+}

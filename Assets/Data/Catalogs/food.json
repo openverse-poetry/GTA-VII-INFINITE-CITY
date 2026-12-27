@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "food",
+  "description": "Gameplay data catalog for food.",
+  "entries": [
+    {
+      "id": "food-001",
+      "name": "food 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "food",
+        "group-0"
+      ]
+    },
+    {
+      "id": "food-002",
+      "name": "food 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "food",
+        "group-1"
+      ]
+    },
+    {
+      "id": "food-003",
+      "name": "food 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "food",
+        "group-2"
+      ]
+    },
+    {
+      "id": "food-004",
+      "name": "food 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "food",
+        "group-3"
+      ]
+    },
+    {
+      "id": "food-005",
+      "name": "food 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "food",
+        "group-0"
+      ]
+    },
+    {
+      "id": "food-006",
+      "name": "food 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "food",
+        "group-1"
+      ]
+    },
+    {
+      "id": "food-007",
+      "name": "food 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "food",
+        "group-2"
+      ]
+    },
+    {
+      "id": "food-008",
+      "name": "food 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "food",
+        "group-3"
+      ]
+    },
+    {
+      "id": "food-009",
+      "name": "food 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "food",
+        "group-0"
+      ]
+    },
+    {
+      "id": "food-010",
+      "name": "food 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "food",
+        "group-1"
+      ]
+    },
+    {
+      "id": "food-011",
+      "name": "food 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "food",
+        "group-2"
+      ]
+    },
+    {
+      "id": "food-012",
+      "name": "food 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "food",
+        "group-3"
+      ]
+    },
+    {
+      "id": "food-013",
+      "name": "food 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "food",
+        "group-0"
+      ]
+    },
+    {
+      "id": "food-014",
+      "name": "food 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "food",
+        "group-1"
+      ]
+    },
+    {
+      "id": "food-015",
+      "name": "food 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "food",
+        "group-2"
+      ]
+    },
+    {
+      "id": "food-016",
+      "name": "food 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "food",
+        "group-3"
+      ]
+    },
+    {
+      "id": "food-017",
+      "name": "food 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "food",
+        "group-0"
+      ]
+    },
+    {
+      "id": "food-018",
+      "name": "food 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "food",
+        "group-1"
+      ]
+    },
+    {
+      "id": "food-019",
+      "name": "food 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "food",
+        "group-2"
+      ]
+    },
+    {
+      "id": "food-020",
+      "name": "food 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "food",
+        "group-3"
+      ]
+    },
+    {
+      "id": "food-021",
+      "name": "food 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "food",
+        "group-0"
+      ]
+    },
+    {
+      "id": "food-022",
+      "name": "food 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "food",
+        "group-1"
+      ]
+    },
+    {
+      "id": "food-023",
+      "name": "food 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "food",
+        "group-2"
+      ]
+    },
+    {
+      "id": "food-024",
+      "name": "food 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "food",
+        "group-3"
+      ]
+    }
+  ]
+}

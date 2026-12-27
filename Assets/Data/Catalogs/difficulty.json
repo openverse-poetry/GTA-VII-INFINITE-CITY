@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "difficulty",
+  "description": "Gameplay data catalog for difficulty.",
+  "entries": [
+    {
+      "id": "difficulty-001",
+      "name": "difficulty 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "difficulty",
+        "group-0"
+      ]
+    },
+    {
+      "id": "difficulty-002",
+      "name": "difficulty 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "difficulty",
+        "group-1"
+      ]
+    },
+    {
+      "id": "difficulty-003",
+      "name": "difficulty 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "difficulty",
+        "group-2"
+      ]
+    },
+    {
+      "id": "difficulty-004",
+      "name": "difficulty 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "difficulty",
+        "group-3"
+      ]
+    },
+    {
+      "id": "difficulty-005",
+      "name": "difficulty 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "difficulty",
+        "group-0"
+      ]
+    },
+    {
+      "id": "difficulty-006",
+      "name": "difficulty 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "difficulty",
+        "group-1"
+      ]
+    },
+    {
+      "id": "difficulty-007",
+      "name": "difficulty 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "difficulty",
+        "group-2"
+      ]
+    },
+    {
+      "id": "difficulty-008",
+      "name": "difficulty 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "difficulty",
+        "group-3"
+      ]
+    },
+    {
+      "id": "difficulty-009",
+      "name": "difficulty 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "difficulty",
+        "group-0"
+      ]
+    },
+    {
+      "id": "difficulty-010",
+      "name": "difficulty 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "difficulty",
+        "group-1"
+      ]
+    },
+    {
+      "id": "difficulty-011",
+      "name": "difficulty 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "difficulty",
+        "group-2"
+      ]
+    },
+    {
+      "id": "difficulty-012",
+      "name": "difficulty 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "difficulty",
+        "group-3"
+      ]
+    },
+    {
+      "id": "difficulty-013",
+      "name": "difficulty 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "difficulty",
+        "group-0"
+      ]
+    },
+    {
+      "id": "difficulty-014",
+      "name": "difficulty 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "difficulty",
+        "group-1"
+      ]
+    },
+    {
+      "id": "difficulty-015",
+      "name": "difficulty 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "difficulty",
+        "group-2"
+      ]
+    },
+    {
+      "id": "difficulty-016",
+      "name": "difficulty 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "difficulty",
+        "group-3"
+      ]
+    },
+    {
+      "id": "difficulty-017",
+      "name": "difficulty 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "difficulty",
+        "group-0"
+      ]
+    },
+    {
+      "id": "difficulty-018",
+      "name": "difficulty 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "difficulty",
+        "group-1"
+      ]
+    },
+    {
+      "id": "difficulty-019",
+      "name": "difficulty 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "difficulty",
+        "group-2"
+      ]
+    },
+    {
+      "id": "difficulty-020",
+      "name": "difficulty 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "difficulty",
+        "group-3"
+      ]
+    },
+    {
+      "id": "difficulty-021",
+      "name": "difficulty 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "difficulty",
+        "group-0"
+      ]
+    },
+    {
+      "id": "difficulty-022",
+      "name": "difficulty 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "difficulty",
+        "group-1"
+      ]
+    },
+    {
+      "id": "difficulty-023",
+      "name": "difficulty 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "difficulty",
+        "group-2"
+      ]
+    },
+    {
+      "id": "difficulty-024",
+      "name": "difficulty 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "difficulty",
+        "group-3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "weapons",
+  "description": "Gameplay data catalog for weapons.",
+  "entries": [
+    {
+      "id": "weapons-001",
+      "name": "weapons 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "weapons",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weapons-002",
+      "name": "weapons 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "weapons",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weapons-003",
+      "name": "weapons 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "weapons",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weapons-004",
+      "name": "weapons 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "weapons",
+        "group-3"
+      ]
+    },
+    {
+      "id": "weapons-005",
+      "name": "weapons 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "weapons",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weapons-006",
+      "name": "weapons 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "weapons",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weapons-007",
+      "name": "weapons 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "weapons",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weapons-008",
+      "name": "weapons 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "weapons",
+        "group-3"
+      ]
+    },
+    {
+      "id": "weapons-009",
+      "name": "weapons 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "weapons",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weapons-010",
+      "name": "weapons 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "weapons",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weapons-011",
+      "name": "weapons 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "weapons",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weapons-012",
+      "name": "weapons 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "weapons",
+        "group-3"
+      ]
+    },
+    {
+      "id": "weapons-013",
+      "name": "weapons 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "weapons",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weapons-014",
+      "name": "weapons 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "weapons",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weapons-015",
+      "name": "weapons 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "weapons",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weapons-016",
+      "name": "weapons 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "weapons",
+        "group-3"
+      ]
+    },
+    {
+      "id": "weapons-017",
+      "name": "weapons 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "weapons",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weapons-018",
+      "name": "weapons 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "weapons",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weapons-019",
+      "name": "weapons 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "weapons",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weapons-020",
+      "name": "weapons 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "weapons",
+        "group-3"
+      ]
+    },
+    {
+      "id": "weapons-021",
+      "name": "weapons 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "weapons",
+        "group-0"
+      ]
+    },
+    {
+      "id": "weapons-022",
+      "name": "weapons 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "weapons",
+        "group-1"
+      ]
+    },
+    {
+      "id": "weapons-023",
+      "name": "weapons 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "weapons",
+        "group-2"
+      ]
+    },
+    {
+      "id": "weapons-024",
+      "name": "weapons 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "weapons",
+        "group-3"
+      ]
+    }
+  ]
+}

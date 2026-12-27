@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "achievements",
+  "description": "Gameplay data catalog for achievements.",
+  "entries": [
+    {
+      "id": "achievements-001",
+      "name": "achievements 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "achievements",
+        "group-0"
+      ]
+    },
+    {
+      "id": "achievements-002",
+      "name": "achievements 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "achievements",
+        "group-1"
+      ]
+    },
+    {
+      "id": "achievements-003",
+      "name": "achievements 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "achievements",
+        "group-2"
+      ]
+    },
+    {
+      "id": "achievements-004",
+      "name": "achievements 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "achievements",
+        "group-3"
+      ]
+    },
+    {
+      "id": "achievements-005",
+      "name": "achievements 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "achievements",
+        "group-0"
+      ]
+    },
+    {
+      "id": "achievements-006",
+      "name": "achievements 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "achievements",
+        "group-1"
+      ]
+    },
+    {
+      "id": "achievements-007",
+      "name": "achievements 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "achievements",
+        "group-2"
+      ]
+    },
+    {
+      "id": "achievements-008",
+      "name": "achievements 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "achievements",
+        "group-3"
+      ]
+    },
+    {
+      "id": "achievements-009",
+      "name": "achievements 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "achievements",
+        "group-0"
+      ]
+    },
+    {
+      "id": "achievements-010",
+      "name": "achievements 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "achievements",
+        "group-1"
+      ]
+    },
+    {
+      "id": "achievements-011",
+      "name": "achievements 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "achievements",
+        "group-2"
+      ]
+    },
+    {
+      "id": "achievements-012",
+      "name": "achievements 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "achievements",
+        "group-3"
+      ]
+    },
+    {
+      "id": "achievements-013",
+      "name": "achievements 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "achievements",
+        "group-0"
+      ]
+    },
+    {
+      "id": "achievements-014",
+      "name": "achievements 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "achievements",
+        "group-1"
+      ]
+    },
+    {
+      "id": "achievements-015",
+      "name": "achievements 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "achievements",
+        "group-2"
+      ]
+    },
+    {
+      "id": "achievements-016",
+      "name": "achievements 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "achievements",
+        "group-3"
+      ]
+    },
+    {
+      "id": "achievements-017",
+      "name": "achievements 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "achievements",
+        "group-0"
+      ]
+    },
+    {
+      "id": "achievements-018",
+      "name": "achievements 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "achievements",
+        "group-1"
+      ]
+    },
+    {
+      "id": "achievements-019",
+      "name": "achievements 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "achievements",
+        "group-2"
+      ]
+    },
+    {
+      "id": "achievements-020",
+      "name": "achievements 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "achievements",
+        "group-3"
+      ]
+    },
+    {
+      "id": "achievements-021",
+      "name": "achievements 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "achievements",
+        "group-0"
+      ]
+    },
+    {
+      "id": "achievements-022",
+      "name": "achievements 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "achievements",
+        "group-1"
+      ]
+    },
+    {
+      "id": "achievements-023",
+      "name": "achievements 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "achievements",
+        "group-2"
+      ]
+    },
+    {
+      "id": "achievements-024",
+      "name": "achievements 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "achievements",
+        "group-3"
+      ]
+    }
+  ]
+}

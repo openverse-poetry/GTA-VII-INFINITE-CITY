@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "police_units",
+  "description": "Gameplay data catalog for police units.",
+  "entries": [
+    {
+      "id": "police_units-001",
+      "name": "police units 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "police_units",
+        "group-0"
+      ]
+    },
+    {
+      "id": "police_units-002",
+      "name": "police units 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "police_units",
+        "group-1"
+      ]
+    },
+    {
+      "id": "police_units-003",
+      "name": "police units 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "police_units",
+        "group-2"
+      ]
+    },
+    {
+      "id": "police_units-004",
+      "name": "police units 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "police_units",
+        "group-3"
+      ]
+    },
+    {
+      "id": "police_units-005",
+      "name": "police units 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "police_units",
+        "group-0"
+      ]
+    },
+    {
+      "id": "police_units-006",
+      "name": "police units 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "police_units",
+        "group-1"
+      ]
+    },
+    {
+      "id": "police_units-007",
+      "name": "police units 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "police_units",
+        "group-2"
+      ]
+    },
+    {
+      "id": "police_units-008",
+      "name": "police units 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "police_units",
+        "group-3"
+      ]
+    },
+    {
+      "id": "police_units-009",
+      "name": "police units 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "police_units",
+        "group-0"
+      ]
+    },
+    {
+      "id": "police_units-010",
+      "name": "police units 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "police_units",
+        "group-1"
+      ]
+    },
+    {
+      "id": "police_units-011",
+      "name": "police units 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "police_units",
+        "group-2"
+      ]
+    },
+    {
+      "id": "police_units-012",
+      "name": "police units 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "police_units",
+        "group-3"
+      ]
+    },
+    {
+      "id": "police_units-013",
+      "name": "police units 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "police_units",
+        "group-0"
+      ]
+    },
+    {
+      "id": "police_units-014",
+      "name": "police units 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "police_units",
+        "group-1"
+      ]
+    },
+    {
+      "id": "police_units-015",
+      "name": "police units 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "police_units",
+        "group-2"
+      ]
+    },
+    {
+      "id": "police_units-016",
+      "name": "police units 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "police_units",
+        "group-3"
+      ]
+    },
+    {
+      "id": "police_units-017",
+      "name": "police units 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "police_units",
+        "group-0"
+      ]
+    },
+    {
+      "id": "police_units-018",
+      "name": "police units 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "police_units",
+        "group-1"
+      ]
+    },
+    {
+      "id": "police_units-019",
+      "name": "police units 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "police_units",
+        "group-2"
+      ]
+    },
+    {
+      "id": "police_units-020",
+      "name": "police units 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "police_units",
+        "group-3"
+      ]
+    },
+    {
+      "id": "police_units-021",
+      "name": "police units 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "police_units",
+        "group-0"
+      ]
+    },
+    {
+      "id": "police_units-022",
+      "name": "police units 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "police_units",
+        "group-1"
+      ]
+    },
+    {
+      "id": "police_units-023",
+      "name": "police units 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "police_units",
+        "group-2"
+      ]
+    },
+    {
+      "id": "police_units-024",
+      "name": "police units 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "police_units",
+        "group-3"
+      ]
+    }
+  ]
+}

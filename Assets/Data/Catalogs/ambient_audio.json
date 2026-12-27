@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "ambient_audio",
+  "description": "Gameplay data catalog for ambient audio.",
+  "entries": [
+    {
+      "id": "ambient_audio-001",
+      "name": "ambient audio 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "ambient_audio",
+        "group-0"
+      ]
+    },
+    {
+      "id": "ambient_audio-002",
+      "name": "ambient audio 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "ambient_audio",
+        "group-1"
+      ]
+    },
+    {
+      "id": "ambient_audio-003",
+      "name": "ambient audio 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "ambient_audio",
+        "group-2"
+      ]
+    },
+    {
+      "id": "ambient_audio-004",
+      "name": "ambient audio 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "ambient_audio",
+        "group-3"
+      ]
+    },
+    {
+      "id": "ambient_audio-005",
+      "name": "ambient audio 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "ambient_audio",
+        "group-0"
+      ]
+    },
+    {
+      "id": "ambient_audio-006",
+      "name": "ambient audio 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "ambient_audio",
+        "group-1"
+      ]
+    },
+    {
+      "id": "ambient_audio-007",
+      "name": "ambient audio 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "ambient_audio",
+        "group-2"
+      ]
+    },
+    {
+      "id": "ambient_audio-008",
+      "name": "ambient audio 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "ambient_audio",
+        "group-3"
+      ]
+    },
+    {
+      "id": "ambient_audio-009",
+      "name": "ambient audio 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "ambient_audio",
+        "group-0"
+      ]
+    },
+    {
+      "id": "ambient_audio-010",
+      "name": "ambient audio 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "ambient_audio",
+        "group-1"
+      ]
+    },
+    {
+      "id": "ambient_audio-011",
+      "name": "ambient audio 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "ambient_audio",
+        "group-2"
+      ]
+    },
+    {
+      "id": "ambient_audio-012",
+      "name": "ambient audio 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "ambient_audio",
+        "group-3"
+      ]
+    },
+    {
+      "id": "ambient_audio-013",
+      "name": "ambient audio 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "ambient_audio",
+        "group-0"
+      ]
+    },
+    {
+      "id": "ambient_audio-014",
+      "name": "ambient audio 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "ambient_audio",
+        "group-1"
+      ]
+    },
+    {
+      "id": "ambient_audio-015",
+      "name": "ambient audio 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "ambient_audio",
+        "group-2"
+      ]
+    },
+    {
+      "id": "ambient_audio-016",
+      "name": "ambient audio 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "ambient_audio",
+        "group-3"
+      ]
+    },
+    {
+      "id": "ambient_audio-017",
+      "name": "ambient audio 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "ambient_audio",
+        "group-0"
+      ]
+    },
+    {
+      "id": "ambient_audio-018",
+      "name": "ambient audio 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "ambient_audio",
+        "group-1"
+      ]
+    },
+    {
+      "id": "ambient_audio-019",
+      "name": "ambient audio 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "ambient_audio",
+        "group-2"
+      ]
+    },
+    {
+      "id": "ambient_audio-020",
+      "name": "ambient audio 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "ambient_audio",
+        "group-3"
+      ]
+    },
+    {
+      "id": "ambient_audio-021",
+      "name": "ambient audio 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "ambient_audio",
+        "group-0"
+      ]
+    },
+    {
+      "id": "ambient_audio-022",
+      "name": "ambient audio 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "ambient_audio",
+        "group-1"
+      ]
+    },
+    {
+      "id": "ambient_audio-023",
+      "name": "ambient audio 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "ambient_audio",
+        "group-2"
+      ]
+    },
+    {
+      "id": "ambient_audio-024",
+      "name": "ambient audio 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "ambient_audio",
+        "group-3"
+      ]
+    }
+  ]
+}

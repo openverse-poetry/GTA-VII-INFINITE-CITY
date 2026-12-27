@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "businesses",
+  "description": "Gameplay data catalog for businesses.",
+  "entries": [
+    {
+      "id": "businesses-001",
+      "name": "businesses 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "businesses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "businesses-002",
+      "name": "businesses 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "businesses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "businesses-003",
+      "name": "businesses 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "businesses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "businesses-004",
+      "name": "businesses 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "businesses",
+        "group-3"
+      ]
+    },
+    {
+      "id": "businesses-005",
+      "name": "businesses 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "businesses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "businesses-006",
+      "name": "businesses 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "businesses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "businesses-007",
+      "name": "businesses 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "businesses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "businesses-008",
+      "name": "businesses 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "businesses",
+        "group-3"
+      ]
+    },
+    {
+      "id": "businesses-009",
+      "name": "businesses 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "businesses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "businesses-010",
+      "name": "businesses 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "businesses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "businesses-011",
+      "name": "businesses 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "businesses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "businesses-012",
+      "name": "businesses 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "businesses",
+        "group-3"
+      ]
+    },
+    {
+      "id": "businesses-013",
+      "name": "businesses 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "businesses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "businesses-014",
+      "name": "businesses 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "businesses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "businesses-015",
+      "name": "businesses 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "businesses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "businesses-016",
+      "name": "businesses 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "businesses",
+        "group-3"
+      ]
+    },
+    {
+      "id": "businesses-017",
+      "name": "businesses 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "businesses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "businesses-018",
+      "name": "businesses 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "businesses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "businesses-019",
+      "name": "businesses 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "businesses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "businesses-020",
+      "name": "businesses 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "businesses",
+        "group-3"
+      ]
+    },
+    {
+      "id": "businesses-021",
+      "name": "businesses 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "businesses",
+        "group-0"
+      ]
+    },
+    {
+      "id": "businesses-022",
+      "name": "businesses 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "businesses",
+        "group-1"
+      ]
+    },
+    {
+      "id": "businesses-023",
+      "name": "businesses 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "businesses",
+        "group-2"
+      ]
+    },
+    {
+      "id": "businesses-024",
+      "name": "businesses 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "businesses",
+        "group-3"
+      ]
+    }
+  ]
+}

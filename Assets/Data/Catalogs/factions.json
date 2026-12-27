@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "factions",
+  "description": "Gameplay data catalog for factions.",
+  "entries": [
+    {
+      "id": "factions-001",
+      "name": "factions 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "factions",
+        "group-0"
+      ]
+    },
+    {
+      "id": "factions-002",
+      "name": "factions 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "factions",
+        "group-1"
+      ]
+    },
+    {
+      "id": "factions-003",
+      "name": "factions 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "factions",
+        "group-2"
+      ]
+    },
+    {
+      "id": "factions-004",
+      "name": "factions 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "factions",
+        "group-3"
+      ]
+    },
+    {
+      "id": "factions-005",
+      "name": "factions 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "factions",
+        "group-0"
+      ]
+    },
+    {
+      "id": "factions-006",
+      "name": "factions 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "factions",
+        "group-1"
+      ]
+    },
+    {
+      "id": "factions-007",
+      "name": "factions 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "factions",
+        "group-2"
+      ]
+    },
+    {
+      "id": "factions-008",
+      "name": "factions 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "factions",
+        "group-3"
+      ]
+    },
+    {
+      "id": "factions-009",
+      "name": "factions 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "factions",
+        "group-0"
+      ]
+    },
+    {
+      "id": "factions-010",
+      "name": "factions 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "factions",
+        "group-1"
+      ]
+    },
+    {
+      "id": "factions-011",
+      "name": "factions 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "factions",
+        "group-2"
+      ]
+    },
+    {
+      "id": "factions-012",
+      "name": "factions 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "factions",
+        "group-3"
+      ]
+    },
+    {
+      "id": "factions-013",
+      "name": "factions 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "factions",
+        "group-0"
+      ]
+    },
+    {
+      "id": "factions-014",
+      "name": "factions 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "factions",
+        "group-1"
+      ]
+    },
+    {
+      "id": "factions-015",
+      "name": "factions 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "factions",
+        "group-2"
+      ]
+    },
+    {
+      "id": "factions-016",
+      "name": "factions 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "factions",
+        "group-3"
+      ]
+    },
+    {
+      "id": "factions-017",
+      "name": "factions 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "factions",
+        "group-0"
+      ]
+    },
+    {
+      "id": "factions-018",
+      "name": "factions 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "factions",
+        "group-1"
+      ]
+    },
+    {
+      "id": "factions-019",
+      "name": "factions 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "factions",
+        "group-2"
+      ]
+    },
+    {
+      "id": "factions-020",
+      "name": "factions 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "factions",
+        "group-3"
+      ]
+    },
+    {
+      "id": "factions-021",
+      "name": "factions 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "factions",
+        "group-0"
+      ]
+    },
+    {
+      "id": "factions-022",
+      "name": "factions 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "factions",
+        "group-1"
+      ]
+    },
+    {
+      "id": "factions-023",
+      "name": "factions 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "factions",
+        "group-2"
+      ]
+    },
+    {
+      "id": "factions-024",
+      "name": "factions 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "factions",
+        "group-3"
+      ]
+    }
+  ]
+}

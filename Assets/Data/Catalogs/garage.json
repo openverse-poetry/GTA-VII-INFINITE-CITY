@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "garage",
+  "description": "Gameplay data catalog for garage.",
+  "entries": [
+    {
+      "id": "garage-001",
+      "name": "garage 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "garage",
+        "group-0"
+      ]
+    },
+    {
+      "id": "garage-002",
+      "name": "garage 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "garage",
+        "group-1"
+      ]
+    },
+    {
+      "id": "garage-003",
+      "name": "garage 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "garage",
+        "group-2"
+      ]
+    },
+    {
+      "id": "garage-004",
+      "name": "garage 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "garage",
+        "group-3"
+      ]
+    },
+    {
+      "id": "garage-005",
+      "name": "garage 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "garage",
+        "group-0"
+      ]
+    },
+    {
+      "id": "garage-006",
+      "name": "garage 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "garage",
+        "group-1"
+      ]
+    },
+    {
+      "id": "garage-007",
+      "name": "garage 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "garage",
+        "group-2"
+      ]
+    },
+    {
+      "id": "garage-008",
+      "name": "garage 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "garage",
+        "group-3"
+      ]
+    },
+    {
+      "id": "garage-009",
+      "name": "garage 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "garage",
+        "group-0"
+      ]
+    },
+    {
+      "id": "garage-010",
+      "name": "garage 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "garage",
+        "group-1"
+      ]
+    },
+    {
+      "id": "garage-011",
+      "name": "garage 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "garage",
+        "group-2"
+      ]
+    },
+    {
+      "id": "garage-012",
+      "name": "garage 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "garage",
+        "group-3"
+      ]
+    },
+    {
+      "id": "garage-013",
+      "name": "garage 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "garage",
+        "group-0"
+      ]
+    },
+    {
+      "id": "garage-014",
+      "name": "garage 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "garage",
+        "group-1"
+      ]
+    },
+    {
+      "id": "garage-015",
+      "name": "garage 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "garage",
+        "group-2"
+      ]
+    },
+    {
+      "id": "garage-016",
+      "name": "garage 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "garage",
+        "group-3"
+      ]
+    },
+    {
+      "id": "garage-017",
+      "name": "garage 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "garage",
+        "group-0"
+      ]
+    },
+    {
+      "id": "garage-018",
+      "name": "garage 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "garage",
+        "group-1"
+      ]
+    },
+    {
+      "id": "garage-019",
+      "name": "garage 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "garage",
+        "group-2"
+      ]
+    },
+    {
+      "id": "garage-020",
+      "name": "garage 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "garage",
+        "group-3"
+      ]
+    },
+    {
+      "id": "garage-021",
+      "name": "garage 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "garage",
+        "group-0"
+      ]
+    },
+    {
+      "id": "garage-022",
+      "name": "garage 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "garage",
+        "group-1"
+      ]
+    },
+    {
+      "id": "garage-023",
+      "name": "garage 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "garage",
+        "group-2"
+      ]
+    },
+    {
+      "id": "garage-024",
+      "name": "garage 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "garage",
+        "group-3"
+      ]
+    }
+  ]
+}

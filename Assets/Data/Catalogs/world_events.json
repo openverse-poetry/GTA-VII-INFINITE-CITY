@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "world_events",
+  "description": "Gameplay data catalog for world events.",
+  "entries": [
+    {
+      "id": "world_events-001",
+      "name": "world events 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "world_events",
+        "group-0"
+      ]
+    },
+    {
+      "id": "world_events-002",
+      "name": "world events 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "world_events",
+        "group-1"
+      ]
+    },
+    {
+      "id": "world_events-003",
+      "name": "world events 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "world_events",
+        "group-2"
+      ]
+    },
+    {
+      "id": "world_events-004",
+      "name": "world events 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "world_events",
+        "group-3"
+      ]
+    },
+    {
+      "id": "world_events-005",
+      "name": "world events 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "world_events",
+        "group-0"
+      ]
+    },
+    {
+      "id": "world_events-006",
+      "name": "world events 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "world_events",
+        "group-1"
+      ]
+    },
+    {
+      "id": "world_events-007",
+      "name": "world events 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "world_events",
+        "group-2"
+      ]
+    },
+    {
+      "id": "world_events-008",
+      "name": "world events 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "world_events",
+        "group-3"
+      ]
+    },
+    {
+      "id": "world_events-009",
+      "name": "world events 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "world_events",
+        "group-0"
+      ]
+    },
+    {
+      "id": "world_events-010",
+      "name": "world events 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "world_events",
+        "group-1"
+      ]
+    },
+    {
+      "id": "world_events-011",
+      "name": "world events 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "world_events",
+        "group-2"
+      ]
+    },
+    {
+      "id": "world_events-012",
+      "name": "world events 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "world_events",
+        "group-3"
+      ]
+    },
+    {
+      "id": "world_events-013",
+      "name": "world events 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "world_events",
+        "group-0"
+      ]
+    },
+    {
+      "id": "world_events-014",
+      "name": "world events 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "world_events",
+        "group-1"
+      ]
+    },
+    {
+      "id": "world_events-015",
+      "name": "world events 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "world_events",
+        "group-2"
+      ]
+    },
+    {
+      "id": "world_events-016",
+      "name": "world events 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "world_events",
+        "group-3"
+      ]
+    },
+    {
+      "id": "world_events-017",
+      "name": "world events 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "world_events",
+        "group-0"
+      ]
+    },
+    {
+      "id": "world_events-018",
+      "name": "world events 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "world_events",
+        "group-1"
+      ]
+    },
+    {
+      "id": "world_events-019",
+      "name": "world events 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "world_events",
+        "group-2"
+      ]
+    },
+    {
+      "id": "world_events-020",
+      "name": "world events 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "world_events",
+        "group-3"
+      ]
+    },
+    {
+      "id": "world_events-021",
+      "name": "world events 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "world_events",
+        "group-0"
+      ]
+    },
+    {
+      "id": "world_events-022",
+      "name": "world events 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "world_events",
+        "group-1"
+      ]
+    },
+    {
+      "id": "world_events-023",
+      "name": "world events 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "world_events",
+        "group-2"
+      ]
+    },
+    {
+      "id": "world_events-024",
+      "name": "world events 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "world_events",
+        "group-3"
+      ]
+    }
+  ]
+}

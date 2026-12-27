@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "districts",
+  "description": "Gameplay data catalog for districts.",
+  "entries": [
+    {
+      "id": "districts-001",
+      "name": "districts 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "districts",
+        "group-0"
+      ]
+    },
+    {
+      "id": "districts-002",
+      "name": "districts 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "districts",
+        "group-1"
+      ]
+    },
+    {
+      "id": "districts-003",
+      "name": "districts 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "districts",
+        "group-2"
+      ]
+    },
+    {
+      "id": "districts-004",
+      "name": "districts 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "districts",
+        "group-3"
+      ]
+    },
+    {
+      "id": "districts-005",
+      "name": "districts 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "districts",
+        "group-0"
+      ]
+    },
+    {
+      "id": "districts-006",
+      "name": "districts 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "districts",
+        "group-1"
+      ]
+    },
+    {
+      "id": "districts-007",
+      "name": "districts 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "districts",
+        "group-2"
+      ]
+    },
+    {
+      "id": "districts-008",
+      "name": "districts 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "districts",
+        "group-3"
+      ]
+    },
+    {
+      "id": "districts-009",
+      "name": "districts 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "districts",
+        "group-0"
+      ]
+    },
+    {
+      "id": "districts-010",
+      "name": "districts 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "districts",
+        "group-1"
+      ]
+    },
+    {
+      "id": "districts-011",
+      "name": "districts 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "districts",
+        "group-2"
+      ]
+    },
+    {
+      "id": "districts-012",
+      "name": "districts 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "districts",
+        "group-3"
+      ]
+    },
+    {
+      "id": "districts-013",
+      "name": "districts 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "districts",
+        "group-0"
+      ]
+    },
+    {
+      "id": "districts-014",
+      "name": "districts 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "districts",
+        "group-1"
+      ]
+    },
+    {
+      "id": "districts-015",
+      "name": "districts 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "districts",
+        "group-2"
+      ]
+    },
+    {
+      "id": "districts-016",
+      "name": "districts 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "districts",
+        "group-3"
+      ]
+    },
+    {
+      "id": "districts-017",
+      "name": "districts 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "districts",
+        "group-0"
+      ]
+    },
+    {
+      "id": "districts-018",
+      "name": "districts 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "districts",
+        "group-1"
+      ]
+    },
+    {
+      "id": "districts-019",
+      "name": "districts 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "districts",
+        "group-2"
+      ]
+    },
+    {
+      "id": "districts-020",
+      "name": "districts 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "districts",
+        "group-3"
+      ]
+    },
+    {
+      "id": "districts-021",
+      "name": "districts 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "districts",
+        "group-0"
+      ]
+    },
+    {
+      "id": "districts-022",
+      "name": "districts 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "districts",
+        "group-1"
+      ]
+    },
+    {
+      "id": "districts-023",
+      "name": "districts 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "districts",
+        "group-2"
+      ]
+    },
+    {
+      "id": "districts-024",
+      "name": "districts 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "districts",
+        "group-3"
+      ]
+    }
+  ]
+}

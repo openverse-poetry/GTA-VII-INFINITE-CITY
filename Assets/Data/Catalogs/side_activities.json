@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "side_activities",
+  "description": "Gameplay data catalog for side activities.",
+  "entries": [
+    {
+      "id": "side_activities-001",
+      "name": "side activities 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "side_activities",
+        "group-0"
+      ]
+    },
+    {
+      "id": "side_activities-002",
+      "name": "side activities 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "side_activities",
+        "group-1"
+      ]
+    },
+    {
+      "id": "side_activities-003",
+      "name": "side activities 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "side_activities",
+        "group-2"
+      ]
+    },
+    {
+      "id": "side_activities-004",
+      "name": "side activities 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "side_activities",
+        "group-3"
+      ]
+    },
+    {
+      "id": "side_activities-005",
+      "name": "side activities 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "side_activities",
+        "group-0"
+      ]
+    },
+    {
+      "id": "side_activities-006",
+      "name": "side activities 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "side_activities",
+        "group-1"
+      ]
+    },
+    {
+      "id": "side_activities-007",
+      "name": "side activities 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "side_activities",
+        "group-2"
+      ]
+    },
+    {
+      "id": "side_activities-008",
+      "name": "side activities 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "side_activities",
+        "group-3"
+      ]
+    },
+    {
+      "id": "side_activities-009",
+      "name": "side activities 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "side_activities",
+        "group-0"
+      ]
+    },
+    {
+      "id": "side_activities-010",
+      "name": "side activities 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "side_activities",
+        "group-1"
+      ]
+    },
+    {
+      "id": "side_activities-011",
+      "name": "side activities 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "side_activities",
+        "group-2"
+      ]
+    },
+    {
+      "id": "side_activities-012",
+      "name": "side activities 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "side_activities",
+        "group-3"
+      ]
+    },
+    {
+      "id": "side_activities-013",
+      "name": "side activities 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "side_activities",
+        "group-0"
+      ]
+    },
+    {
+      "id": "side_activities-014",
+      "name": "side activities 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "side_activities",
+        "group-1"
+      ]
+    },
+    {
+      "id": "side_activities-015",
+      "name": "side activities 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "side_activities",
+        "group-2"
+      ]
+    },
+    {
+      "id": "side_activities-016",
+      "name": "side activities 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "side_activities",
+        "group-3"
+      ]
+    },
+    {
+      "id": "side_activities-017",
+      "name": "side activities 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "side_activities",
+        "group-0"
+      ]
+    },
+    {
+      "id": "side_activities-018",
+      "name": "side activities 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "side_activities",
+        "group-1"
+      ]
+    },
+    {
+      "id": "side_activities-019",
+      "name": "side activities 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "side_activities",
+        "group-2"
+      ]
+    },
+    {
+      "id": "side_activities-020",
+      "name": "side activities 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "side_activities",
+        "group-3"
+      ]
+    },
+    {
+      "id": "side_activities-021",
+      "name": "side activities 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "side_activities",
+        "group-0"
+      ]
+    },
+    {
+      "id": "side_activities-022",
+      "name": "side activities 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "side_activities",
+        "group-1"
+      ]
+    },
+    {
+      "id": "side_activities-023",
+      "name": "side activities 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "side_activities",
+        "group-2"
+      ]
+    },
+    {
+      "id": "side_activities-024",
+      "name": "side activities 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "side_activities",
+        "group-3"
+      ]
+    }
+  ]
+}

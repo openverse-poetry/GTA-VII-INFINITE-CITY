@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 1,
+  "catalog": "dialogue_topics",
+  "description": "Gameplay data catalog for dialogue topics.",
+  "entries": [
+    {
+      "id": "dialogue_topics-001",
+      "name": "dialogue topics 1",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 100,
+      "tags": [
+        "dialogue_topics",
+        "group-0"
+      ]
+    },
+    {
+      "id": "dialogue_topics-002",
+      "name": "dialogue topics 2",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 375,
+      "tags": [
+        "dialogue_topics",
+        "group-1"
+      ]
+    },
+    {
+      "id": "dialogue_topics-003",
+      "name": "dialogue topics 3",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 650,
+      "tags": [
+        "dialogue_topics",
+        "group-2"
+      ]
+    },
+    {
+      "id": "dialogue_topics-004",
+      "name": "dialogue topics 4",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 925,
+      "tags": [
+        "dialogue_topics",
+        "group-3"
+      ]
+    },
+    {
+      "id": "dialogue_topics-005",
+      "name": "dialogue topics 5",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 1200,
+      "tags": [
+        "dialogue_topics",
+        "group-0"
+      ]
+    },
+    {
+      "id": "dialogue_topics-006",
+      "name": "dialogue topics 6",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 1475,
+      "tags": [
+        "dialogue_topics",
+        "group-1"
+      ]
+    },
+    {
+      "id": "dialogue_topics-007",
+      "name": "dialogue topics 7",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 1750,
+      "tags": [
+        "dialogue_topics",
+        "group-2"
+      ]
+    },
+    {
+      "id": "dialogue_topics-008",
+      "name": "dialogue topics 8",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 2025,
+      "tags": [
+        "dialogue_topics",
+        "group-3"
+      ]
+    },
+    {
+      "id": "dialogue_topics-009",
+      "name": "dialogue topics 9",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 2300,
+      "tags": [
+        "dialogue_topics",
+        "group-0"
+      ]
+    },
+    {
+      "id": "dialogue_topics-010",
+      "name": "dialogue topics 10",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 2575,
+      "tags": [
+        "dialogue_topics",
+        "group-1"
+      ]
+    },
+    {
+      "id": "dialogue_topics-011",
+      "name": "dialogue topics 11",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 2850,
+      "tags": [
+        "dialogue_topics",
+        "group-2"
+      ]
+    },
+    {
+      "id": "dialogue_topics-012",
+      "name": "dialogue topics 12",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 3125,
+      "tags": [
+        "dialogue_topics",
+        "group-3"
+      ]
+    },
+    {
+      "id": "dialogue_topics-013",
+      "name": "dialogue topics 13",
+      "tier": "common",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 1,
+      "price": 3400,
+      "tags": [
+        "dialogue_topics",
+        "group-0"
+      ]
+    },
+    {
+      "id": "dialogue_topics-014",
+      "name": "dialogue topics 14",
+      "tier": "uncommon",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 2,
+      "price": 3675,
+      "tags": [
+        "dialogue_topics",
+        "group-1"
+      ]
+    },
+    {
+      "id": "dialogue_topics-015",
+      "name": "dialogue topics 15",
+      "tier": "rare",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 3,
+      "price": 3950,
+      "tags": [
+        "dialogue_topics",
+        "group-2"
+      ]
+    },
+    {
+      "id": "dialogue_topics-016",
+      "name": "dialogue topics 16",
+      "tier": "epic",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 4,
+      "price": 4225,
+      "tags": [
+        "dialogue_topics",
+        "group-3"
+      ]
+    },
+    {
+      "id": "dialogue_topics-017",
+      "name": "dialogue topics 17",
+      "tier": "common",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 5,
+      "price": 4500,
+      "tags": [
+        "dialogue_topics",
+        "group-0"
+      ]
+    },
+    {
+      "id": "dialogue_topics-018",
+      "name": "dialogue topics 18",
+      "tier": "uncommon",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 6,
+      "price": 4775,
+      "tags": [
+        "dialogue_topics",
+        "group-1"
+      ]
+    },
+    {
+      "id": "dialogue_topics-019",
+      "name": "dialogue topics 19",
+      "tier": "rare",
+      "district": "downtown",
+      "enabled": true,
+      "unlockLevel": 7,
+      "price": 5050,
+      "tags": [
+        "dialogue_topics",
+        "group-2"
+      ]
+    },
+    {
+      "id": "dialogue_topics-020",
+      "name": "dialogue topics 20",
+      "tier": "epic",
+      "district": "industrial",
+      "enabled": true,
+      "unlockLevel": 8,
+      "price": 5325,
+      "tags": [
+        "dialogue_topics",
+        "group-3"
+      ]
+    },
+    {
+      "id": "dialogue_topics-021",
+      "name": "dialogue topics 21",
+      "tier": "common",
+      "district": "harbor",
+      "enabled": true,
+      "unlockLevel": 9,
+      "price": 5600,
+      "tags": [
+        "dialogue_topics",
+        "group-0"
+      ]
+    },
+    {
+      "id": "dialogue_topics-022",
+      "name": "dialogue topics 22",
+      "tier": "uncommon",
+      "district": "suburbs",
+      "enabled": true,
+      "unlockLevel": 10,
+      "price": 5875,
+      "tags": [
+        "dialogue_topics",
+        "group-1"
+      ]
+    },
+    {
+      "id": "dialogue_topics-023",
+      "name": "dialogue topics 23",
+      "tier": "rare",
+      "district": "old-town",
+      "enabled": true,
+      "unlockLevel": 11,
+      "price": 6150,
+      "tags": [
+        "dialogue_topics",
+        "group-2"
+      ]
+    },
+    {
+      "id": "dialogue_topics-024",
+      "name": "dialogue topics 24",
+      "tier": "epic",
+      "district": "airport",
+      "enabled": true,
+      "unlockLevel": 12,
+      "price": 6425,
+      "tags": [
+        "dialogue_topics",
+        "group-3"
+      ]
+    }
+  ]
+}
