@@ -1,0 +1,12 @@
+{
+  "locale": "ru",
+  "version": 1,
+  "strings": {
+    "menu.play": "Play",
+    "menu.settings": "Settings",
+    "menu.quit": "Quit",
+    "hud.health": "Health",
+    "hud.money": "Money",
+    "mission.start": "Start mission"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "missions-profile-072",
+  "schemaVersion": 1,
+  "system": "missions",
+  "enabled": true,
+  "priority": 2,
+  "updateInterval": 0.15000000000000002,
+  "limits": {
+    "soft": 225,
+    "hard": 200
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 21,
+    "maxSize": 121
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "missions",
+    "infinite-city",
+    "profile-8"
+  ]
+}

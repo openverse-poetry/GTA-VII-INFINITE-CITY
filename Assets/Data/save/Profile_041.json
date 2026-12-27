@@ -1,0 +1,26 @@
+{
+  "id": "save-profile-041",
+  "schemaVersion": 1,
+  "system": "save",
+  "enabled": true,
+  "priority": 1,
+  "updateInterval": 0.1,
+  "limits": {
+    "soft": 50,
+    "hard": 150
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 10,
+    "maxSize": 140
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "save",
+    "infinite-city",
+    "profile-4"
+  ]
+}

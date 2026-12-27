@@ -1,0 +1,26 @@
+{
+  "id": "services-profile-105",
+  "schemaVersion": 1,
+  "system": "services",
+  "enabled": true,
+  "priority": 5,
+  "updateInterval": 0.30000000000000004,
+  "limits": {
+    "soft": 50,
+    "hard": 350
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 14,
+    "maxSize": 104
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "services",
+    "infinite-city",
+    "profile-5"
+  ]
+}

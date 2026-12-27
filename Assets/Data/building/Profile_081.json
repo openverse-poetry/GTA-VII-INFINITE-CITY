@@ -1,0 +1,26 @@
+{
+  "id": "building-profile-081",
+  "schemaVersion": 1,
+  "system": "building",
+  "enabled": true,
+  "priority": 1,
+  "updateInterval": 0.1,
+  "limits": {
+    "soft": 50,
+    "hard": 150
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 10,
+    "maxSize": 130
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "building",
+    "infinite-city",
+    "profile-8"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "services-profile-017",
+  "schemaVersion": 1,
+  "system": "services",
+  "enabled": true,
+  "priority": 2,
+  "updateInterval": 0.4,
+  "limits": {
+    "soft": 50,
+    "hard": 450
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 26,
+    "maxSize": 116
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "services",
+    "infinite-city",
+    "profile-7"
+  ]
+}

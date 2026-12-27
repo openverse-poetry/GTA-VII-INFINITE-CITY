@@ -1,0 +1,26 @@
+{
+  "id": "traffic-profile-113",
+  "schemaVersion": 1,
+  "system": "traffic",
+  "enabled": true,
+  "priority": 3,
+  "updateInterval": 0.2,
+  "limits": {
+    "soft": 50,
+    "hard": 250
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 22,
+    "maxSize": 112
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "traffic",
+    "infinite-city",
+    "profile-4"
+  ]
+}

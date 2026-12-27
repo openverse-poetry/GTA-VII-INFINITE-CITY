@@ -1,0 +1,26 @@
+{
+  "id": "navigation-profile-065",
+  "schemaVersion": 1,
+  "system": "navigation",
+  "enabled": true,
+  "priority": 5,
+  "updateInterval": 0.30000000000000004,
+  "limits": {
+    "soft": 50,
+    "hard": 350
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 14,
+    "maxSize": 114
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "navigation",
+    "infinite-city",
+    "profile-1"
+  ]
+}

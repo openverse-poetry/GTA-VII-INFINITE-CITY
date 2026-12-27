@@ -1,0 +1,26 @@
+{
+  "id": "world-profile-111",
+  "schemaVersion": 1,
+  "system": "world",
+  "enabled": true,
+  "priority": 1,
+  "updateInterval": 0.1,
+  "limits": {
+    "soft": 200,
+    "hard": 150
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 20,
+    "maxSize": 110
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "world",
+    "infinite-city",
+    "profile-2"
+  ]
+}

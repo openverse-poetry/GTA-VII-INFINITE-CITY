@@ -1,0 +1,26 @@
+{
+  "id": "vehicles-profile-090",
+  "schemaVersion": 1,
+  "system": "vehicles",
+  "enabled": true,
+  "priority": 5,
+  "updateInterval": 0.55,
+  "limits": {
+    "soft": 75,
+    "hard": 600
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 19,
+    "maxSize": 139
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "vehicles",
+    "infinite-city",
+    "profile-8"
+  ]
+}

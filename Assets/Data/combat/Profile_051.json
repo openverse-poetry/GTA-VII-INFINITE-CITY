@@ -1,0 +1,26 @@
+{
+  "id": "combat-profile-051",
+  "schemaVersion": 1,
+  "system": "combat",
+  "enabled": true,
+  "priority": 1,
+  "updateInterval": 0.1,
+  "limits": {
+    "soft": 100,
+    "hard": 150
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 20,
+    "maxSize": 100
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "combat",
+    "infinite-city",
+    "profile-5"
+  ]
+}

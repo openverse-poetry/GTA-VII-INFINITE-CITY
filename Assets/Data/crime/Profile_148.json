@@ -1,0 +1,26 @@
+{
+  "id": "crime-profile-148",
+  "schemaVersion": 1,
+  "system": "crime",
+  "enabled": true,
+  "priority": 3,
+  "updateInterval": 0.45000000000000007,
+  "limits": {
+    "soft": 125,
+    "hard": 500
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 17,
+    "maxSize": 147
+  },
+  "persistence": {
+    "save": true,
+    "replicate": false
+  },
+  "tags": [
+    "crime",
+    "infinite-city",
+    "profile-3"
+  ]
+}

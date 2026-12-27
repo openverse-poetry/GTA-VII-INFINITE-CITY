@@ -1,0 +1,26 @@
+{
+  "id": "ai-profile-064",
+  "schemaVersion": 1,
+  "system": "ai",
+  "enabled": true,
+  "priority": 4,
+  "updateInterval": 0.25,
+  "limits": {
+    "soft": 225,
+    "hard": 300
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 13,
+    "maxSize": 113
+  },
+  "persistence": {
+    "save": true,
+    "replicate": false
+  },
+  "tags": [
+    "ai",
+    "infinite-city",
+    "profile-0"
+  ]
+}

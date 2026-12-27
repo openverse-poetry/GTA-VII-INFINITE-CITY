@@ -1,0 +1,26 @@
+{
+  "id": "player-profile-141",
+  "schemaVersion": 1,
+  "system": "player",
+  "enabled": true,
+  "priority": 1,
+  "updateInterval": 0.1,
+  "limits": {
+    "soft": 150,
+    "hard": 150
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 10,
+    "maxSize": 140
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "player",
+    "infinite-city",
+    "profile-5"
+  ]
+}

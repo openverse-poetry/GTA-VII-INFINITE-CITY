@@ -1,0 +1,26 @@
+{
+  "id": "ui-profile-054",
+  "schemaVersion": 1,
+  "system": "ui",
+  "enabled": true,
+  "priority": 4,
+  "updateInterval": 0.25,
+  "limits": {
+    "soft": 175,
+    "hard": 300
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 23,
+    "maxSize": 103
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "ui",
+    "infinite-city",
+    "profile-8"
+  ]
+}

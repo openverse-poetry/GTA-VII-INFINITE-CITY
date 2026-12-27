@@ -1,0 +1,26 @@
+{
+  "id": "police-profile-049",
+  "schemaVersion": 1,
+  "system": "police",
+  "enabled": true,
+  "priority": 4,
+  "updateInterval": 0.5,
+  "limits": {
+    "soft": 50,
+    "hard": 550
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 18,
+    "maxSize": 148
+  },
+  "persistence": {
+    "save": true,
+    "replicate": false
+  },
+  "tags": [
+    "police",
+    "infinite-city",
+    "profile-3"
+  ]
+}

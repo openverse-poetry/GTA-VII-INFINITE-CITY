@@ -1,0 +1,26 @@
+{
+  "id": "multiplayer-profile-106",
+  "schemaVersion": 1,
+  "system": "multiplayer",
+  "enabled": true,
+  "priority": 1,
+  "updateInterval": 0.35,
+  "limits": {
+    "soft": 75,
+    "hard": 400
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 15,
+    "maxSize": 105
+  },
+  "persistence": {
+    "save": true,
+    "replicate": false
+  },
+  "tags": [
+    "multiplayer",
+    "infinite-city",
+    "profile-6"
+  ]
+}

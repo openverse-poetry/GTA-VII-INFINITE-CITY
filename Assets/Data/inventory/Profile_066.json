@@ -1,0 +1,26 @@
+{
+  "id": "inventory-profile-066",
+  "schemaVersion": 1,
+  "system": "inventory",
+  "enabled": true,
+  "priority": 1,
+  "updateInterval": 0.35,
+  "limits": {
+    "soft": 75,
+    "hard": 400
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 15,
+    "maxSize": 115
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "inventory",
+    "infinite-city",
+    "profile-2"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "audio-profile-055",
+  "schemaVersion": 1,
+  "system": "audio",
+  "enabled": true,
+  "priority": 5,
+  "updateInterval": 0.30000000000000004,
+  "limits": {
+    "soft": 200,
+    "hard": 350
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 24,
+    "maxSize": 104
+  },
+  "persistence": {
+    "save": true,
+    "replicate": false
+  },
+  "tags": [
+    "audio",
+    "infinite-city",
+    "profile-0"
+  ]
+}

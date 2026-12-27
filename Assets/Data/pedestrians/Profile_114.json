@@ -1,0 +1,26 @@
+{
+  "id": "pedestrians-profile-114",
+  "schemaVersion": 1,
+  "system": "pedestrians",
+  "enabled": true,
+  "priority": 4,
+  "updateInterval": 0.25,
+  "limits": {
+    "soft": 75,
+    "hard": 300
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 23,
+    "maxSize": 113
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "pedestrians",
+    "infinite-city",
+    "profile-5"
+  ]
+}

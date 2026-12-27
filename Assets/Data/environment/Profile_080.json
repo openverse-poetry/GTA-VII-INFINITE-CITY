@@ -1,0 +1,26 @@
+{
+  "id": "environment-profile-080",
+  "schemaVersion": 1,
+  "system": "environment",
+  "enabled": true,
+  "priority": 5,
+  "updateInterval": 0.55,
+  "limits": {
+    "soft": 225,
+    "hard": 600
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 29,
+    "maxSize": 129
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "environment",
+    "infinite-city",
+    "profile-7"
+  ]
+}

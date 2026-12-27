@@ -1,0 +1,26 @@
+{
+  "id": "animation-profile-100",
+  "schemaVersion": 1,
+  "system": "animation",
+  "enabled": true,
+  "priority": 5,
+  "updateInterval": 0.55,
+  "limits": {
+    "soft": 125,
+    "hard": 600
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 29,
+    "maxSize": 149
+  },
+  "persistence": {
+    "save": true,
+    "replicate": false
+  },
+  "tags": [
+    "animation",
+    "infinite-city",
+    "profile-0"
+  ]
+}

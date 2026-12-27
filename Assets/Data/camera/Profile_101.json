@@ -1,0 +1,26 @@
+{
+  "id": "camera-profile-101",
+  "schemaVersion": 1,
+  "system": "camera",
+  "enabled": true,
+  "priority": 1,
+  "updateInterval": 0.1,
+  "limits": {
+    "soft": 150,
+    "hard": 150
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 10,
+    "maxSize": 100
+  },
+  "persistence": {
+    "save": false,
+    "replicate": false
+  },
+  "tags": [
+    "camera",
+    "infinite-city",
+    "profile-1"
+  ]
+}

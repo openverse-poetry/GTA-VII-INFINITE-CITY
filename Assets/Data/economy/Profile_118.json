@@ -1,0 +1,26 @@
+{
+  "id": "economy-profile-118",
+  "schemaVersion": 1,
+  "system": "economy",
+  "enabled": true,
+  "priority": 3,
+  "updateInterval": 0.45000000000000007,
+  "limits": {
+    "soft": 175,
+    "hard": 500
+  },
+  "pooling": {
+    "enabled": true,
+    "initialSize": 27,
+    "maxSize": 117
+  },
+  "persistence": {
+    "save": true,
+    "replicate": false
+  },
+  "tags": [
+    "economy",
+    "infinite-city",
+    "profile-0"
+  ]
+}
